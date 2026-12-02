@@ -1,0 +1,16 @@
+{
+  "schema_version": 2,
+  "contract": "client-artifact-v1",
+  "entrypoint": "index.md",
+  "reports": [
+    "late-repairs"
+  ],
+  "scope": "Client artifact candidate: every file under report/ except this manifest. Narrative and explicitly selected cited evidence/assets only; human content review required, not an automatic sanitizer.",
+  "files": {
+    "index.md": "9be144d7cc81a9f25674ff1421c5dfa942cd84a49e4a2ef7fd67551916a78c2e",
+    "late-repairs/evidence/bookings-by-weekday.csv": "b0ad3593dfcfbce4cc77c615102f7a191c259d15aa8f37370c8e4537df7a7269",
+    "late-repairs/evidence/supplier-lead-times.csv": "b0e60513e50e6d86912d2202c4af3985c489a033e9fdc69d7a92fc4f4a3c7318",
+    "late-repairs/report/deck-outline.md": "495a62a40e6655f1dc89907fffacf6fc5862e5572418f3bc95ae3e4dae5a91fa",
+    "late-repairs/report/index.md": "e28b8373f1713733776d39dbafa88fb920eccf6f2f1b67f8724a2140e4b11b32"
+  }
+}
