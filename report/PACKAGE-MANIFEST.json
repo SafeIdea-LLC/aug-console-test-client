@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "contract": "client-artifact-v1",
+  "entrypoint": "index.md",
+  "reports": [
+    "wide-format"
+  ],
+  "scope": "Client artifact candidate: every file under report/ except this manifest. Narrative and explicitly selected cited evidence/assets only; human content review required, not an automatic sanitizer.",
+  "files": {
+    "index.md": "0c8757ffb14d8baad63f8359233a299841568150df102aee7d4eddc6bca848dd",
+    "wide-format/report/index.md": "508551f4275208c474b877447239714d061436d4c5c492218c894f3a7cb59a1f"
+  }
+}
