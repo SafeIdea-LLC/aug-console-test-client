@@ -8,5 +8,7 @@ aug-console's `test/fixtures/` has it. The tests load them with
 
 - `v2026-12-02T21-00Z`: Tidewater (`test/fixtures/tidewater/report` at aug-console 96e7484)
 - `v2026-12-02T21-01Z`: Kestrel (`test/fixtures/kestrel/report` at aug-console 96e7484)
+- `v2026-12-03T12-39Z`: Fieldnote, the skills and MCP App spikes' package (`test/fixtures/fieldnote/report` at
+  aug-console 6aca866)
 
 `main` holds only this file.
