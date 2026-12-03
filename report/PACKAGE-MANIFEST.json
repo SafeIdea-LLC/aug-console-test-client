@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "contract": "client-artifact-v1",
+  "entrypoint": "index.md",
+  "reports": [
+    "more-clients"
+  ],
+  "scope": "Client artifact candidate: every file under report/ except this manifest. Narrative and explicitly selected cited evidence/assets only; human content review required, not an automatic sanitizer.",
+  "files": {
+    "index.md": "13c09542bcb4acd1ab11e59d2823f4dda7f4ab0ef9f931419ccdac5d82cc4890",
+    "more-clients/evidence/ai-review-test.csv": "c55cfa13b09af4128567a4f45e5f01f6b28bd2cdff4a6846fdfeedd8bcb41cdf",
+    "more-clients/evidence/hours-by-work.csv": "8e64c020d4b1c32f2a471bc39d6ff0a40f92ef08023dfaa20f407c4333eb8e90",
+    "more-clients/evidence/model-inputs.csv": "9143ffa21c0b9e0960e4a2fe294bab6d1dcd4b9acf5f1c48e1dfd2712b31fc57",
+    "more-clients/evidence/monthly-fees.csv": "617d91d6682f6a287a6caf5bc6972ad0c904be88f4152c362fe993b2b886e5f7",
+    "more-clients/evidence/pricing-models.csv": "d895bdbf1b897684a14d43bb575e51a72104254a8829f415ce05413fa63a6cf2",
+    "more-clients/evidence/prospects.csv": "b8b3f57bf835667559c0adea395b239f567b3cd20405f1d361e245b91192fd33",
+    "more-clients/evidence/scenarios.csv": "5b945a97978c768aa690c78d04f14413d5c816f7807a17dc665f45f000125c69",
+    "more-clients/report/deck-outline.md": "b6a608a0fe6a1fe75632d2bedc2c6d1f4e23d3bd5692ea4df2ca9df37d5ac53d",
+    "more-clients/report/index.md": "6762c8b04dba81aae220beb638a604c071d20e66427dc06624f9037078233798"
+  }
+}

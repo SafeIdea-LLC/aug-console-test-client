@@ -1,0 +1,10 @@
+input,value,low,high,unit,what_it_is
+current_fees_2027,144000,,,GBP,What your two clients' contracts for 2027 come to
+full_monthly_fee,6000,4500,7500,GBP a month,The fee you quote a new full client
+start_month,3,1,12,month of 2027,The month the third client starts (3 is March)
+hours_per_full_client,60,,,hours a month,Your hours on one full client today
+hours_available,130,,,hours a month,The two partners' client hours each month
+hours_used_now,120,,,hours a month,Your hours on your two clients today
+hours_freed_share,25,16,35,percent,The share of client hours AI gives back
+lighter_monthly_fee,3500,,,GBP a month,The fee for a lighter engagement
+lighter_hours,30,,,hours a month,Your hours on a lighter engagement today

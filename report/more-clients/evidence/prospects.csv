@@ -1,0 +1,15 @@
+rank,company,what_they_do,public_sign,sign_date,likelihood_pct,fee_band,fit,score,connection
+1,Copperleaf Cider,Craft cider maker,Opened a second cidery and is hiring a head of marketing,2026-11-12,45,A,5,88,partner
+2,Brindle Bakery Co.,Wholesale sourdough bakery,Won a supermarket listing for spring 2027,2026-10-28,40,A,5,84,none
+3,Hollowmere Dairy,Farmhouse cheese and yoghurt,Took a growth loan to double its capacity,2026-11-05,35,A,4,79,own
+4,Kettlecrane Teas,Loose-leaf tea blender,Rebranded its online shop,2026-10-14,35,B,4,74,none
+5,Ashgrove Preserves,Jams and chutneys,New owners after a sale,2026-11-19,30,B,5,72,partner
+6,Larkspur Kombucha,Fermented drinks,Entered two export markets,2026-09-30,30,B,4,68,none
+7,Redmoor Crisps,Hand-cooked crisps,Launched a lower-salt range,2026-11-02,25,B,3,63,none
+8,Thistlebank Gin,Small-batch distillery,Planning a visitor centre,2026-10-21,25,A,3,61,own
+9,Otterburn Oats,Porridge and granola,Lost its largest retail listing,2026-11-08,20,B,4,58,none
+10,Pennyroyal Pasta,Fresh pasta,Opened a factory shop,2026-10-03,20,C,3,52,partner
+11,Greyfriars Coffee Roasters,Speciality coffee,Hiring its first marketing lead,2026-11-15,20,B,3,50,none
+12,Wrenfield Honey,Honey and beeswax,Won a regional food award,2026-09-18,15,C,4,47,none
+13,Moorcock Mustard,Condiments,Its founders put it up for sale,2026-11-21,10,A,2,41,none
+14,Bluestone Water,Spring water,Signed a new distribution deal,2026-10-09,10,C,2,36,none
