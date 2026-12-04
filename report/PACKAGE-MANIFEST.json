@@ -1,0 +1,38 @@
+{
+  "schema_version": 2,
+  "contract": "client-artifact-v1",
+  "entrypoint": "index.md",
+  "reports": [
+    "planned-repairs"
+  ],
+  "scope": "Client artifact candidate: every file under report/ except this manifest. Narrative and explicitly selected cited evidence/assets only; human content review required, not an automatic sanitizer.",
+  "files": {
+    "index.html": "50ca96ef0dc43fa4e865ae5a70b596ac01dfdddf3ee51c1fa84067ff19f83d6a",
+    "index.md": "1c6a462993f41bd4355f2b520257d98e6946adcffa8b93c0b0c498234d1751ba",
+    "planned-repairs/assets/buildings.csv": "a9bf3105fb7916095d433a682bdca3e808c2d8a4a17411394fd837c1c960faf2",
+    "planned-repairs/assets/contractor-invoices.csv": "a686e2b1e4cda02977253e0713cb584997f33f160f8b084edf3e441433f26116",
+    "planned-repairs/assets/job-types.csv": "6c09bd7c600864f56b7a6ad68cb7cd22f47380fd898b74f58268cc7c7e738f1d",
+    "planned-repairs/assets/jobs-sample.csv": "f0f3895c5af12f38f98b4071b40165056622e3ce2e8fae5136e2e7674f36fa08",
+    "planned-repairs/assets/options.csv": "c41fae0542f8f35328c707c279cfe08e16dccc87fce06acade82620254b34677",
+    "planned-repairs/assets/repair-log.csv": "f615064ef26ab33bf035671c43c7bdbd786f55f6d36d0b9b30d72fb581a584f4",
+    "planned-repairs/assets/risks.csv": "8dccf109ce63c60f9e790cc6069abff58a8db702ce87b1aece2c7d218662c04f",
+    "planned-repairs/assets/scenarios.csv": "bc4a9b89f31169d7aba766730dfba257aec68e877189212f20e168cf3e8b378d",
+    "planned-repairs/assets/spend-lines.csv": "09881a8a4853988380299bcdadf3430aa9fca1ef1db830713dffb73a7a865bd4",
+    "planned-repairs/assets/suppliers.csv": "94527a4dc5af83d21678e1941fd66e804bfbc5e0e9fa2740cb1184bff73c3857",
+    "planned-repairs/assets/survey-items.csv": "a6f5dddb7150576f495e68019899791fe0395624c350325c4516580bced8e95f",
+    "planned-repairs/assets/tenant-comments.csv": "77f8d00aeb61eadb035eac17efd2d0f03dda021d60316319f8653400fb940ed4",
+    "planned-repairs/evidence/sources.md": "09159312c934e44f8aacdf3c9e1d5b62e6ca7401b070f63d0033dffa2d5b7345",
+    "planned-repairs/report/boilers.md": "d6778500a3bc77615915eb6b51256fbc656d2c6867f2bef12f7f46a2a2bcf8fa",
+    "planned-repairs/report/contractors.md": "80db8c4d28e309b08367e55dda2964ff57ee7b5c9dd76e410abb9ac88b3e5006",
+    "planned-repairs/report/costs.md": "aaff7cd69c04a49ae5ff80484c83ee7200619b9fa38c226eac03286d388bc169",
+    "planned-repairs/report/damp.md": "94e4257a953bb1fca59e071ba88fd604742142541c18be6451c041e1c99bac8c",
+    "planned-repairs/report/deck-outline.md": "a10bdf381c3cdddbdc7a426bcddab4d3ba5af0b1164af902e97c9ccad966b4fb",
+    "planned-repairs/report/funding.md": "a0133bb18d0f3d7275790dac57a8cba21d34acb8606923953d9959e09d331d6e",
+    "planned-repairs/report/index.md": "cbf581ca40695c51bdf9261fcff6b5f0d5b4b6528730fd0e3c29c31e140c728d",
+    "planned-repairs/report/method.md": "dead26c1a00ec6bc98c143ca682335135f637b196496002595a92778bf47090d",
+    "planned-repairs/report/myst.yml": "bcb458dc37afff8e5f1409b3827b106637dc3e9d6d4df7ba780bec770f01911e",
+    "planned-repairs/report/risks.md": "2ca1275da6ec84b7e782383fc1794aaefafda5fb401afd2242748e74100a5cbf",
+    "planned-repairs/report/roofs.md": "89a11a998690f38d552d65f7eebb750723de8b8df35826f506ea54ec0c0f5931",
+    "planned-repairs/report/tenants.md": "752dafefdafb6468420c9634925ec28f4691f52a68be49674ddd5575833880df"
+  }
+}

@@ -1,0 +1,691 @@
+description,trade,can_be_planned,schedule_code
+lifted flashing in the living room (type 1),roofing,yes,RO000
+noisy pump in the living room (type 2),heating,yes,HE001
+dripping tap in the stairwell (type 3),plumbing,yes,PL002
+lights tripping on the landing (type 4),electrical,no,EL003
+rotten skirting on the landing (type 5),joinery,no,JO004
+condensation on a bedroom wall in the kitchen (type 6),damp and mould,yes,DA005
+cracked pane in the back bedroom (type 7),glazing,yes,GL006
+cracked downpipe by the back door (type 8),roofing,no,RO007
+pressure dropping in the loft (type 9),heating,no,HE008
+seized stopcock in the loft (type 10),plumbing,yes,PL009
+lights tripping in the back bedroom (type 11),electrical,no,EL010
+broken window catch at the rear of the building (type 12),joinery,yes,JO011
+damp patch by the window in the living room (type 13),damp and mould,no,DA012
+cracked pane in the living room (type 14),glazing,yes,GL013
+torn roofing felt in the living room (type 15),roofing,no,RO014
+pressure dropping in the stairwell (type 16),heating,no,HE015
+slow bath drain in the kitchen (type 17),plumbing,yes,PL016
+chirping smoke alarm in the kitchen (type 18),electrical,no,EL017
+broken window catch above the front door (type 19),joinery,no,JO018
+condensation on a bedroom wall above the front door (type 20),damp and mould,no,DA019
+cracked pane at the rear of the building (type 21),glazing,no,GL020
+torn roofing felt in the kitchen (type 22),roofing,no,RO021
+radiator cold at the top in the loft (type 23),heating,no,HE022
+seized stopcock above the front door (type 24),plumbing,no,PL023
+scorched socket in the bathroom (type 25),electrical,yes,EL024
+kitchen unit hinge in the kitchen (type 26),joinery,no,JO025
+damp patch by the window above the front door (type 27),damp and mould,yes,DA026
+draught at the letterbox in the loft (type 28),glazing,yes,GL027
+loose ridge tiles in the loft (type 29),roofing,yes,RO028
+pressure dropping in the loft (type 30),heating,yes,HE029
+knocking pipes on the landing (type 31),plumbing,yes,PL030
+chirping smoke alarm in the back bedroom (type 32),electrical,no,EL031
+kitchen unit hinge in the kitchen (type 33),joinery,no,JO032
+condensation on a bedroom wall in the living room (type 34),damp and mould,yes,DA033
+misted double glazing at the rear of the building (type 35),glazing,yes,GL034
+blocked gutter in the back bedroom (type 36),roofing,yes,RO035
+thermostat not responding in the loft (type 37),heating,no,HE036
+cistern running in the kitchen (type 38),plumbing,no,PL037
+scorched socket in the bathroom (type 39),electrical,yes,EL038
+sticking door in the living room (type 40),joinery,no,JO039
+musty smell in the hall above the front door (type 41),damp and mould,no,DA040
+misted double glazing above the front door (type 42),glazing,yes,GL041
+torn roofing felt on the landing (type 43),roofing,yes,RO042
+no hot water on the landing (type 44),heating,no,HE043
+dripping tap in the loft (type 45),plumbing,yes,PL044
+lights tripping by the back door (type 46),electrical,yes,EL045
+loose stair tread above the front door (type 47),joinery,yes,JO046
+musty smell in the hall in the back bedroom (type 48),damp and mould,no,DA047
+cracked pane in the living room (type 49),glazing,no,GL048
+slipped slates by the back door (type 50),roofing,yes,RO049
+radiator cold at the top in the back bedroom (type 51),heating,no,HE050
+dripping tap by the back door (type 52),plumbing,yes,PL051
+consumer unit tripping in the loft (type 53),electrical,no,EL052
+loose stair tread in the loft (type 54),joinery,yes,JO053
+tide mark on a ground-floor wall on the landing (type 55),damp and mould,no,DA054
+cracked pane in the living room (type 56),glazing,yes,GL055
+lifted flashing in the kitchen (type 57),roofing,no,RO056
+noisy pump in the bathroom (type 58),heating,yes,HE057
+leak under the sink in the kitchen (type 59),plumbing,yes,PL058
+failed outdoor light at the rear of the building (type 60),electrical,yes,EL059
+broken window catch in the kitchen (type 61),joinery,yes,JO060
+musty smell in the hall in the bathroom (type 62),damp and mould,no,DA061
+draught at the letterbox in the back bedroom (type 63),glazing,yes,GL062
+blocked gutter in the kitchen (type 64),roofing,yes,RO063
+radiator cold at the top in the stairwell (type 65),heating,yes,HE064
+slow bath drain in the back bedroom (type 66),plumbing,yes,PL065
+lights tripping in the loft (type 67),electrical,yes,EL066
+rotten skirting in the loft (type 68),joinery,no,JO067
+tide mark on a ground-floor wall in the back bedroom (type 69),damp and mould,yes,DA068
+perished seal in the bathroom (type 70),glazing,no,GL069
+slipped slates at the rear of the building (type 71),roofing,yes,RO070
+no hot water at the rear of the building (type 72),heating,no,HE071
+cistern running by the back door (type 73),plumbing,no,PL072
+consumer unit tripping at the rear of the building (type 74),electrical,no,EL073
+loose stair tread in the loft (type 75),joinery,no,JO074
+tide mark on a ground-floor wall by the back door (type 76),damp and mould,yes,DA075
+draught at the letterbox in the stairwell (type 77),glazing,yes,GL076
+loose ridge tiles in the stairwell (type 78),roofing,yes,RO077
+pressure dropping above the front door (type 79),heating,yes,HE078
+leak under the sink in the stairwell (type 80),plumbing,no,PL079
+chirping smoke alarm in the stairwell (type 81),electrical,yes,EL080
+broken window catch in the living room (type 82),joinery,no,JO081
+condensation on a bedroom wall in the back bedroom (type 83),damp and mould,no,DA082
+window that will not lock by the back door (type 84),glazing,no,GL083
+blocked gutter on the landing (type 85),roofing,no,RO084
+thermostat not responding on the landing (type 86),heating,yes,HE085
+cistern running on the landing (type 87),plumbing,no,PL086
+scorched socket on the landing (type 88),electrical,yes,EL087
+fence panel down in the living room (type 89),joinery,yes,JO088
+mould in the bathroom corner on the landing (type 90),damp and mould,yes,DA089
+cracked pane by the back door (type 91),glazing,no,GL090
+blocked gutter in the back bedroom (type 92),roofing,no,RO091
+pressure dropping by the back door (type 93),heating,yes,HE092
+dripping tap in the living room (type 94),plumbing,yes,PL093
+lights tripping at the rear of the building (type 95),electrical,no,EL094
+broken window catch in the bathroom (type 96),joinery,yes,JO095
+mould in the bathroom corner in the bathroom (type 97),damp and mould,no,DA096
+window that will not lock in the bathroom (type 98),glazing,no,GL097
+cracked downpipe in the loft (type 99),roofing,no,RO098
+boiler lockout in the bathroom (type 100),heating,no,HE099
+dripping tap by the back door (type 101),plumbing,no,PL100
+scorched socket in the living room (type 102),electrical,yes,EL101
+kitchen unit hinge in the kitchen (type 103),joinery,no,JO102
+tide mark on a ground-floor wall on the landing (type 104),damp and mould,no,DA103
+draught at the letterbox above the front door (type 105),glazing,yes,GL104
+loose ridge tiles in the back bedroom (type 106),roofing,no,RO105
+noisy pump by the back door (type 107),heating,yes,HE106
+dripping tap in the loft (type 108),plumbing,yes,PL107
+lights tripping on the landing (type 109),electrical,no,EL108
+sticking door in the loft (type 110),joinery,yes,JO109
+damp patch by the window in the loft (type 111),damp and mould,yes,DA110
+cracked pane in the loft (type 112),glazing,no,GL111
+lifted flashing in the loft (type 113),roofing,yes,RO112
+radiator cold at the top above the front door (type 114),heating,no,HE113
+leak under the sink in the loft (type 115),plumbing,no,PL114
+consumer unit tripping in the kitchen (type 116),electrical,yes,EL115
+sticking door in the kitchen (type 117),joinery,yes,JO116
+condensation on a bedroom wall in the kitchen (type 118),damp and mould,no,DA117
+draught at the letterbox by the back door (type 119),glazing,yes,GL118
+blocked gutter in the kitchen (type 120),roofing,no,RO119
+noisy pump by the back door (type 121),heating,yes,HE120
+leak under the sink above the front door (type 122),plumbing,no,PL121
+chirping smoke alarm by the back door (type 123),electrical,yes,EL122
+sticking door in the back bedroom (type 124),joinery,yes,JO123
+condensation on a bedroom wall in the stairwell (type 125),damp and mould,yes,DA124
+broken trickle vent in the loft (type 126),glazing,yes,GL125
+lifted flashing by the back door (type 127),roofing,no,RO126
+pressure dropping in the loft (type 128),heating,no,HE127
+seized stopcock in the back bedroom (type 129),plumbing,yes,PL128
+dead extractor fan above the front door (type 130),electrical,no,EL129
+fence panel down above the front door (type 131),joinery,no,JO130
+mould in the bathroom corner in the stairwell (type 132),damp and mould,yes,DA131
+draught at the letterbox by the back door (type 133),glazing,yes,GL132
+slipped slates in the back bedroom (type 134),roofing,yes,RO133
+pressure dropping in the back bedroom (type 135),heating,no,HE134
+leak under the sink in the back bedroom (type 136),plumbing,yes,PL135
+dead extractor fan in the back bedroom (type 137),electrical,no,EL136
+kitchen unit hinge in the loft (type 138),joinery,yes,JO137
+tide mark on a ground-floor wall in the back bedroom (type 139),damp and mould,no,DA138
+cracked pane above the front door (type 140),glazing,yes,GL139
+loose ridge tiles in the back bedroom (type 141),roofing,no,RO140
+radiator cold at the top in the back bedroom (type 142),heating,no,HE141
+seized stopcock in the bathroom (type 143),plumbing,yes,PL142
+failed outdoor light in the back bedroom (type 144),electrical,yes,EL143
+loose stair tread in the bathroom (type 145),joinery,yes,JO144
+tide mark on a ground-floor wall by the back door (type 146),damp and mould,yes,DA145
+window that will not lock by the back door (type 147),glazing,no,GL146
+torn roofing felt on the landing (type 148),roofing,no,RO147
+no hot water in the living room (type 149),heating,yes,HE148
+knocking pipes at the rear of the building (type 150),plumbing,no,PL149
+chirping smoke alarm above the front door (type 151),electrical,yes,EL150
+fence panel down in the bathroom (type 152),joinery,no,JO151
+condensation on a bedroom wall in the kitchen (type 153),damp and mould,yes,DA152
+broken trickle vent in the stairwell (type 154),glazing,no,GL153
+torn roofing felt by the back door (type 155),roofing,no,RO154
+pressure dropping in the stairwell (type 156),heating,no,HE155
+slow bath drain in the back bedroom (type 157),plumbing,no,PL156
+consumer unit tripping at the rear of the building (type 158),electrical,no,EL157
+kitchen unit hinge in the kitchen (type 159),joinery,yes,JO158
+musty smell in the hall above the front door (type 160),damp and mould,yes,DA159
+draught at the letterbox by the back door (type 161),glazing,yes,GL160
+cracked downpipe in the kitchen (type 162),roofing,yes,RO161
+no hot water in the loft (type 163),heating,no,HE162
+slow bath drain by the back door (type 164),plumbing,no,PL163
+chirping smoke alarm on the landing (type 165),electrical,no,EL164
+kitchen unit hinge by the back door (type 166),joinery,yes,JO165
+black mould behind the wardrobe in the kitchen (type 167),damp and mould,yes,DA166
+misted double glazing in the kitchen (type 168),glazing,yes,GL167
+lifted flashing in the bathroom (type 169),roofing,no,RO168
+noisy pump by the back door (type 170),heating,no,HE169
+cistern running by the back door (type 171),plumbing,yes,PL170
+chirping smoke alarm above the front door (type 172),electrical,yes,EL171
+kitchen unit hinge in the stairwell (type 173),joinery,yes,JO172
+musty smell in the hall in the loft (type 174),damp and mould,no,DA173
+misted double glazing in the loft (type 175),glazing,no,GL174
+lifted flashing in the kitchen (type 176),roofing,no,RO175
+thermostat not responding in the loft (type 177),heating,no,HE176
+dripping tap in the living room (type 178),plumbing,yes,PL177
+scorched socket in the bathroom (type 179),electrical,no,EL178
+sticking door in the living room (type 180),joinery,no,JO179
+musty smell in the hall above the front door (type 181),damp and mould,no,DA180
+perished seal above the front door (type 182),glazing,no,GL181
+blocked gutter in the kitchen (type 183),roofing,yes,RO182
+thermostat not responding in the living room (type 184),heating,no,HE183
+dripping tap in the loft (type 185),plumbing,yes,PL184
+chirping smoke alarm in the back bedroom (type 186),electrical,no,EL185
+broken window catch in the living room (type 187),joinery,no,JO186
+black mould behind the wardrobe by the back door (type 188),damp and mould,yes,DA187
+cracked pane above the front door (type 189),glazing,yes,GL188
+lifted flashing by the back door (type 190),roofing,no,RO189
+radiator cold at the top in the living room (type 191),heating,no,HE190
+knocking pipes in the kitchen (type 192),plumbing,no,PL191
+dead extractor fan above the front door (type 193),electrical,no,EL192
+fence panel down in the back bedroom (type 194),joinery,yes,JO193
+tide mark on a ground-floor wall by the back door (type 195),damp and mould,yes,DA194
+misted double glazing in the living room (type 196),glazing,yes,GL195
+loose ridge tiles in the bathroom (type 197),roofing,no,RO196
+boiler lockout on the landing (type 198),heating,yes,HE197
+seized stopcock by the back door (type 199),plumbing,yes,PL198
+scorched socket above the front door (type 200),electrical,no,EL199
+broken window catch in the stairwell (type 201),joinery,yes,JO200
+black mould behind the wardrobe by the back door (type 202),damp and mould,yes,DA201
+perished seal in the living room (type 203),glazing,no,GL202
+cracked downpipe above the front door (type 204),roofing,no,RO203
+radiator cold at the top in the kitchen (type 205),heating,no,HE204
+dripping tap in the stairwell (type 206),plumbing,yes,PL205
+scorched socket in the back bedroom (type 207),electrical,no,EL206
+broken window catch above the front door (type 208),joinery,no,JO207
+condensation on a bedroom wall in the kitchen (type 209),damp and mould,no,DA208
+draught at the letterbox in the stairwell (type 210),glazing,yes,GL209
+blocked gutter above the front door (type 211),roofing,yes,RO210
+no hot water on the landing (type 212),heating,yes,HE211
+cistern running on the landing (type 213),plumbing,yes,PL212
+lights tripping in the back bedroom (type 214),electrical,yes,EL213
+sticking door above the front door (type 215),joinery,no,JO214
+tide mark on a ground-floor wall in the back bedroom (type 216),damp and mould,no,DA215
+misted double glazing in the loft (type 217),glazing,no,GL216
+torn roofing felt in the living room (type 218),roofing,no,RO217
+radiator cold at the top at the rear of the building (type 219),heating,yes,HE218
+slow bath drain in the kitchen (type 220),plumbing,yes,PL219
+scorched socket at the rear of the building (type 221),electrical,yes,EL220
+broken window catch above the front door (type 222),joinery,no,JO221
+mould in the bathroom corner in the loft (type 223),damp and mould,no,DA222
+window that will not lock by the back door (type 224),glazing,no,GL223
+torn roofing felt at the rear of the building (type 225),roofing,yes,RO224
+noisy pump in the loft (type 226),heating,yes,HE225
+slow bath drain in the stairwell (type 227),plumbing,no,PL226
+chirping smoke alarm at the rear of the building (type 228),electrical,no,EL227
+loose stair tread in the living room (type 229),joinery,yes,JO228
+musty smell in the hall in the back bedroom (type 230),damp and mould,yes,DA229
+perished seal in the back bedroom (type 231),glazing,no,GL230
+cracked downpipe in the loft (type 232),roofing,yes,RO231
+noisy pump in the bathroom (type 233),heating,no,HE232
+knocking pipes on the landing (type 234),plumbing,yes,PL233
+dead extractor fan in the living room (type 235),electrical,no,EL234
+rotten skirting in the living room (type 236),joinery,no,JO235
+musty smell in the hall above the front door (type 237),damp and mould,no,DA236
+cracked pane in the kitchen (type 238),glazing,yes,GL237
+lifted flashing at the rear of the building (type 239),roofing,yes,RO238
+no hot water in the living room (type 240),heating,yes,HE239
+cistern running in the kitchen (type 241),plumbing,yes,PL240
+scorched socket by the back door (type 242),electrical,yes,EL241
+broken window catch in the living room (type 243),joinery,yes,JO242
+condensation on a bedroom wall at the rear of the building (type 244),damp and mould,yes,DA243
+broken trickle vent in the loft (type 245),glazing,no,GL244
+lifted flashing in the living room (type 246),roofing,yes,RO245
+pressure dropping in the bathroom (type 247),heating,yes,HE246
+cistern running in the stairwell (type 248),plumbing,no,PL247
+lights tripping in the living room (type 249),electrical,no,EL248
+broken window catch in the kitchen (type 250),joinery,yes,JO249
+condensation on a bedroom wall in the kitchen (type 251),damp and mould,no,DA250
+window that will not lock in the loft (type 252),glazing,yes,GL251
+cracked downpipe above the front door (type 253),roofing,no,RO252
+pressure dropping in the back bedroom (type 254),heating,yes,HE253
+slow bath drain in the back bedroom (type 255),plumbing,no,PL254
+consumer unit tripping in the loft (type 256),electrical,no,EL255
+kitchen unit hinge in the bathroom (type 257),joinery,yes,JO256
+damp patch by the window on the landing (type 258),damp and mould,yes,DA257
+draught at the letterbox in the back bedroom (type 259),glazing,yes,GL258
+lifted flashing above the front door (type 260),roofing,yes,RO259
+radiator cold at the top in the stairwell (type 261),heating,yes,HE260
+knocking pipes in the kitchen (type 262),plumbing,yes,PL261
+consumer unit tripping in the back bedroom (type 263),electrical,no,EL262
+sticking door on the landing (type 264),joinery,no,JO263
+condensation on a bedroom wall in the living room (type 265),damp and mould,no,DA264
+cracked pane in the back bedroom (type 266),glazing,yes,GL265
+loose ridge tiles in the back bedroom (type 267),roofing,yes,RO266
+noisy pump in the loft (type 268),heating,yes,HE267
+knocking pipes in the loft (type 269),plumbing,no,PL268
+lights tripping in the kitchen (type 270),electrical,no,EL269
+rotten skirting in the back bedroom (type 271),joinery,yes,JO270
+black mould behind the wardrobe in the loft (type 272),damp and mould,yes,DA271
+perished seal on the landing (type 273),glazing,no,GL272
+loose ridge tiles in the stairwell (type 274),roofing,yes,RO273
+no hot water in the loft (type 275),heating,no,HE274
+knocking pipes at the rear of the building (type 276),plumbing,yes,PL275
+failed outdoor light by the back door (type 277),electrical,no,EL276
+broken window catch by the back door (type 278),joinery,no,JO277
+damp patch by the window in the back bedroom (type 279),damp and mould,yes,DA278
+window that will not lock at the rear of the building (type 280),glazing,yes,GL279
+slipped slates by the back door (type 281),roofing,yes,RO280
+pressure dropping in the living room (type 282),heating,no,HE281
+dripping tap in the loft (type 283),plumbing,no,PL282
+dead extractor fan in the kitchen (type 284),electrical,no,EL000
+loose stair tread in the back bedroom (type 285),joinery,yes,JO001
+mould in the bathroom corner in the stairwell (type 286),damp and mould,yes,DA002
+cracked pane in the back bedroom (type 287),glazing,no,GL003
+lifted flashing by the back door (type 288),roofing,no,RO004
+radiator cold at the top on the landing (type 289),heating,no,HE005
+dripping tap in the back bedroom (type 290),plumbing,yes,PL006
+scorched socket in the bathroom (type 291),electrical,yes,EL007
+sticking door in the back bedroom (type 292),joinery,yes,JO008
+condensation on a bedroom wall on the landing (type 293),damp and mould,no,DA009
+draught at the letterbox above the front door (type 294),glazing,no,GL010
+slipped slates at the rear of the building (type 295),roofing,no,RO011
+noisy pump above the front door (type 296),heating,yes,HE012
+dripping tap at the rear of the building (type 297),plumbing,no,PL013
+dead extractor fan in the stairwell (type 298),electrical,no,EL014
+loose stair tread by the back door (type 299),joinery,no,JO015
+condensation on a bedroom wall in the living room (type 300),damp and mould,no,DA016
+cracked pane in the back bedroom (type 301),glazing,yes,GL017
+slipped slates by the back door (type 302),roofing,no,RO018
+thermostat not responding in the loft (type 303),heating,yes,HE019
+leak under the sink in the bathroom (type 304),plumbing,no,PL020
+chirping smoke alarm in the loft (type 305),electrical,no,EL021
+kitchen unit hinge at the rear of the building (type 306),joinery,yes,JO022
+musty smell in the hall above the front door (type 307),damp and mould,yes,DA023
+perished seal in the loft (type 308),glazing,yes,GL024
+slipped slates in the stairwell (type 309),roofing,no,RO025
+noisy pump in the living room (type 310),heating,yes,HE026
+seized stopcock above the front door (type 311),plumbing,no,PL027
+dead extractor fan in the bathroom (type 312),electrical,no,EL028
+loose stair tread above the front door (type 313),joinery,no,JO029
+condensation on a bedroom wall at the rear of the building (type 314),damp and mould,no,DA030
+perished seal in the stairwell (type 315),glazing,no,GL031
+torn roofing felt at the rear of the building (type 316),roofing,yes,RO032
+pressure dropping in the loft (type 317),heating,yes,HE033
+leak under the sink above the front door (type 318),plumbing,no,PL034
+scorched socket on the landing (type 319),electrical,no,EL035
+broken window catch in the stairwell (type 320),joinery,no,JO036
+musty smell in the hall on the landing (type 321),damp and mould,no,DA037
+misted double glazing at the rear of the building (type 322),glazing,no,GL038
+slipped slates at the rear of the building (type 323),roofing,yes,RO039
+pressure dropping in the bathroom (type 324),heating,no,HE040
+cistern running by the back door (type 325),plumbing,no,PL041
+failed outdoor light on the landing (type 326),electrical,yes,EL042
+kitchen unit hinge on the landing (type 327),joinery,no,JO043
+condensation on a bedroom wall in the back bedroom (type 328),damp and mould,no,DA044
+perished seal in the bathroom (type 329),glazing,no,GL045
+slipped slates in the kitchen (type 330),roofing,no,RO046
+boiler lockout in the stairwell (type 331),heating,no,HE047
+cistern running at the rear of the building (type 332),plumbing,no,PL048
+consumer unit tripping in the kitchen (type 333),electrical,no,EL049
+fence panel down in the stairwell (type 334),joinery,no,JO050
+damp patch by the window at the rear of the building (type 335),damp and mould,yes,DA051
+cracked pane on the landing (type 336),glazing,no,GL052
+slipped slates by the back door (type 337),roofing,no,RO053
+pressure dropping in the living room (type 338),heating,no,HE054
+slow bath drain in the kitchen (type 339),plumbing,no,PL055
+consumer unit tripping in the back bedroom (type 340),electrical,yes,EL056
+rotten skirting above the front door (type 341),joinery,yes,JO057
+tide mark on a ground-floor wall above the front door (type 342),damp and mould,yes,DA058
+broken trickle vent above the front door (type 343),glazing,no,GL059
+lifted flashing in the bathroom (type 344),roofing,yes,RO060
+radiator cold at the top in the stairwell (type 345),heating,yes,HE061
+seized stopcock at the rear of the building (type 346),plumbing,no,PL062
+chirping smoke alarm in the stairwell (type 347),electrical,no,EL063
+sticking door on the landing (type 348),joinery,yes,JO064
+tide mark on a ground-floor wall in the back bedroom (type 349),damp and mould,no,DA065
+window that will not lock in the kitchen (type 350),glazing,no,GL066
+torn roofing felt on the landing (type 351),roofing,yes,RO067
+boiler lockout on the landing (type 352),heating,no,HE068
+cistern running in the stairwell (type 353),plumbing,no,PL069
+consumer unit tripping in the bathroom (type 354),electrical,yes,EL070
+fence panel down in the stairwell (type 355),joinery,no,JO071
+condensation on a bedroom wall at the rear of the building (type 356),damp and mould,yes,DA072
+misted double glazing at the rear of the building (type 357),glazing,no,GL073
+loose ridge tiles in the stairwell (type 358),roofing,yes,RO074
+no hot water in the loft (type 359),heating,no,HE075
+knocking pipes on the landing (type 360),plumbing,yes,PL076
+dead extractor fan in the loft (type 361),electrical,no,EL077
+sticking door in the kitchen (type 362),joinery,no,JO078
+damp patch by the window in the living room (type 363),damp and mould,no,DA079
+perished seal in the living room (type 364),glazing,no,GL080
+blocked gutter above the front door (type 365),roofing,yes,RO081
+pressure dropping in the living room (type 366),heating,no,HE082
+dripping tap at the rear of the building (type 367),plumbing,no,PL083
+consumer unit tripping on the landing (type 368),electrical,no,EL084
+kitchen unit hinge in the back bedroom (type 369),joinery,yes,JO085
+condensation on a bedroom wall above the front door (type 370),damp and mould,yes,DA086
+misted double glazing in the bathroom (type 371),glazing,no,GL087
+slipped slates in the bathroom (type 372),roofing,no,RO088
+boiler lockout in the living room (type 373),heating,yes,HE089
+dripping tap in the loft (type 374),plumbing,no,PL090
+dead extractor fan above the front door (type 375),electrical,no,EL091
+kitchen unit hinge in the bathroom (type 376),joinery,yes,JO092
+mould in the bathroom corner in the living room (type 377),damp and mould,yes,DA093
+cracked pane in the bathroom (type 378),glazing,yes,GL094
+slipped slates in the loft (type 379),roofing,no,RO095
+noisy pump in the back bedroom (type 380),heating,yes,HE096
+seized stopcock in the stairwell (type 381),plumbing,no,PL097
+failed outdoor light above the front door (type 382),electrical,no,EL098
+fence panel down on the landing (type 383),joinery,no,JO099
+musty smell in the hall in the back bedroom (type 384),damp and mould,no,DA100
+broken trickle vent in the loft (type 385),glazing,yes,GL101
+slipped slates in the stairwell (type 386),roofing,yes,RO102
+pressure dropping on the landing (type 387),heating,no,HE103
+cistern running at the rear of the building (type 388),plumbing,no,PL104
+consumer unit tripping in the back bedroom (type 389),electrical,yes,EL105
+fence panel down in the back bedroom (type 390),joinery,no,JO106
+mould in the bathroom corner at the rear of the building (type 391),damp and mould,yes,DA107
+cracked pane on the landing (type 392),glazing,yes,GL108
+cracked downpipe in the stairwell (type 393),roofing,no,RO109
+pressure dropping in the living room (type 394),heating,no,HE110
+slow bath drain in the loft (type 395),plumbing,no,PL111
+chirping smoke alarm in the loft (type 396),electrical,yes,EL112
+fence panel down in the living room (type 397),joinery,yes,JO113
+damp patch by the window above the front door (type 398),damp and mould,no,DA114
+draught at the letterbox in the kitchen (type 399),glazing,no,GL115
+slipped slates in the stairwell (type 400),roofing,no,RO116
+pressure dropping in the bathroom (type 401),heating,yes,HE117
+leak under the sink above the front door (type 402),plumbing,yes,PL118
+chirping smoke alarm in the living room (type 403),electrical,no,EL119
+sticking door above the front door (type 404),joinery,yes,JO120
+condensation on a bedroom wall in the stairwell (type 405),damp and mould,no,DA121
+broken trickle vent on the landing (type 406),glazing,yes,GL122
+lifted flashing above the front door (type 407),roofing,no,RO123
+thermostat not responding in the loft (type 408),heating,no,HE124
+cistern running at the rear of the building (type 409),plumbing,no,PL125
+scorched socket in the back bedroom (type 410),electrical,yes,EL126
+loose stair tread in the kitchen (type 411),joinery,yes,JO127
+tide mark on a ground-floor wall in the kitchen (type 412),damp and mould,yes,DA128
+draught at the letterbox in the loft (type 413),glazing,yes,GL129
+loose ridge tiles at the rear of the building (type 414),roofing,no,RO130
+no hot water in the back bedroom (type 415),heating,no,HE131
+seized stopcock above the front door (type 416),plumbing,no,PL132
+dead extractor fan in the loft (type 417),electrical,yes,EL133
+rotten skirting in the stairwell (type 418),joinery,no,JO134
+tide mark on a ground-floor wall by the back door (type 419),damp and mould,yes,DA135
+perished seal at the rear of the building (type 420),glazing,no,GL136
+cracked downpipe above the front door (type 421),roofing,yes,RO137
+boiler lockout in the stairwell (type 422),heating,yes,HE138
+leak under the sink in the stairwell (type 423),plumbing,yes,PL139
+failed outdoor light by the back door (type 424),electrical,no,EL140
+broken window catch in the stairwell (type 425),joinery,no,JO141
+black mould behind the wardrobe in the kitchen (type 426),damp and mould,no,DA142
+misted double glazing above the front door (type 427),glazing,yes,GL143
+torn roofing felt in the living room (type 428),roofing,no,RO144
+thermostat not responding in the kitchen (type 429),heating,no,HE145
+leak under the sink in the stairwell (type 430),plumbing,yes,PL146
+failed outdoor light above the front door (type 431),electrical,yes,EL147
+rotten skirting in the back bedroom (type 432),joinery,yes,JO148
+musty smell in the hall in the living room (type 433),damp and mould,yes,DA149
+cracked pane on the landing (type 434),glazing,no,GL150
+loose ridge tiles on the landing (type 435),roofing,yes,RO151
+radiator cold at the top by the back door (type 436),heating,yes,HE152
+knocking pipes at the rear of the building (type 437),plumbing,no,PL153
+dead extractor fan in the loft (type 438),electrical,yes,EL154
+loose stair tread at the rear of the building (type 439),joinery,no,JO155
+black mould behind the wardrobe by the back door (type 440),damp and mould,no,DA156
+broken trickle vent by the back door (type 441),glazing,yes,GL157
+blocked gutter in the back bedroom (type 442),roofing,no,RO158
+thermostat not responding in the stairwell (type 443),heating,yes,HE159
+seized stopcock in the loft (type 444),plumbing,yes,PL160
+dead extractor fan on the landing (type 445),electrical,yes,EL161
+broken window catch in the stairwell (type 446),joinery,yes,JO162
+mould in the bathroom corner in the kitchen (type 447),damp and mould,yes,DA163
+misted double glazing in the stairwell (type 448),glazing,yes,GL164
+slipped slates in the stairwell (type 449),roofing,yes,RO165
+radiator cold at the top in the stairwell (type 450),heating,yes,HE166
+cistern running in the living room (type 451),plumbing,no,PL167
+lights tripping on the landing (type 452),electrical,no,EL168
+fence panel down at the rear of the building (type 453),joinery,no,JO169
+condensation on a bedroom wall on the landing (type 454),damp and mould,yes,DA170
+window that will not lock in the stairwell (type 455),glazing,no,GL171
+blocked gutter in the loft (type 456),roofing,no,RO172
+thermostat not responding by the back door (type 457),heating,no,HE173
+slow bath drain in the back bedroom (type 458),plumbing,yes,PL174
+scorched socket in the stairwell (type 459),electrical,no,EL175
+rotten skirting at the rear of the building (type 460),joinery,no,JO176
+mould in the bathroom corner in the kitchen (type 461),damp and mould,yes,DA177
+window that will not lock at the rear of the building (type 462),glazing,no,GL178
+torn roofing felt by the back door (type 463),roofing,yes,RO179
+boiler lockout in the bathroom (type 464),heating,no,HE180
+leak under the sink in the bathroom (type 465),plumbing,yes,PL181
+failed outdoor light in the loft (type 466),electrical,no,EL182
+rotten skirting in the stairwell (type 467),joinery,yes,JO183
+mould in the bathroom corner at the rear of the building (type 468),damp and mould,yes,DA184
+misted double glazing above the front door (type 469),glazing,no,GL185
+slipped slates above the front door (type 470),roofing,no,RO186
+thermostat not responding on the landing (type 471),heating,no,HE187
+slow bath drain in the stairwell (type 472),plumbing,no,PL188
+scorched socket in the bathroom (type 473),electrical,yes,EL189
+loose stair tread in the loft (type 474),joinery,yes,JO190
+mould in the bathroom corner in the back bedroom (type 475),damp and mould,no,DA191
+misted double glazing in the stairwell (type 476),glazing,no,GL192
+lifted flashing in the bathroom (type 477),roofing,yes,RO193
+thermostat not responding in the stairwell (type 478),heating,no,HE194
+dripping tap in the back bedroom (type 479),plumbing,yes,PL195
+dead extractor fan in the stairwell (type 480),electrical,no,EL196
+kitchen unit hinge in the bathroom (type 481),joinery,yes,JO197
+black mould behind the wardrobe in the kitchen (type 482),damp and mould,yes,DA198
+perished seal in the back bedroom (type 483),glazing,yes,GL199
+torn roofing felt in the bathroom (type 484),roofing,yes,RO200
+thermostat not responding by the back door (type 485),heating,no,HE201
+dripping tap at the rear of the building (type 486),plumbing,yes,PL202
+chirping smoke alarm in the living room (type 487),electrical,no,EL203
+sticking door in the kitchen (type 488),joinery,yes,JO204
+musty smell in the hall by the back door (type 489),damp and mould,yes,DA205
+window that will not lock at the rear of the building (type 490),glazing,yes,GL206
+loose ridge tiles in the living room (type 491),roofing,yes,RO207
+thermostat not responding in the stairwell (type 492),heating,no,HE208
+leak under the sink by the back door (type 493),plumbing,yes,PL209
+chirping smoke alarm in the back bedroom (type 494),electrical,yes,EL210
+fence panel down in the kitchen (type 495),joinery,yes,JO211
+condensation on a bedroom wall in the living room (type 496),damp and mould,no,DA212
+window that will not lock in the living room (type 497),glazing,no,GL213
+torn roofing felt in the back bedroom (type 498),roofing,no,RO214
+noisy pump in the kitchen (type 499),heating,yes,HE215
+dripping tap in the stairwell (type 500),plumbing,no,PL216
+lights tripping in the loft (type 501),electrical,no,EL217
+fence panel down in the kitchen (type 502),joinery,no,JO218
+musty smell in the hall at the rear of the building (type 503),damp and mould,no,DA219
+window that will not lock in the bathroom (type 504),glazing,no,GL220
+loose ridge tiles in the living room (type 505),roofing,yes,RO221
+noisy pump at the rear of the building (type 506),heating,yes,HE222
+knocking pipes in the kitchen (type 507),plumbing,no,PL223
+chirping smoke alarm in the loft (type 508),electrical,yes,EL224
+sticking door in the kitchen (type 509),joinery,yes,JO225
+black mould behind the wardrobe by the back door (type 510),damp and mould,yes,DA226
+broken trickle vent by the back door (type 511),glazing,no,GL227
+slipped slates in the loft (type 512),roofing,no,RO228
+no hot water in the bathroom (type 513),heating,no,HE229
+slow bath drain above the front door (type 514),plumbing,no,PL230
+scorched socket above the front door (type 515),electrical,no,EL231
+rotten skirting by the back door (type 516),joinery,no,JO232
+black mould behind the wardrobe by the back door (type 517),damp and mould,no,DA233
+window that will not lock in the living room (type 518),glazing,yes,GL234
+torn roofing felt in the loft (type 519),roofing,no,RO235
+no hot water in the back bedroom (type 520),heating,yes,HE236
+dripping tap in the stairwell (type 521),plumbing,yes,PL237
+scorched socket above the front door (type 522),electrical,yes,EL238
+sticking door in the bathroom (type 523),joinery,no,JO239
+damp patch by the window in the bathroom (type 524),damp and mould,yes,DA240
+draught at the letterbox in the living room (type 525),glazing,yes,GL241
+blocked gutter in the kitchen (type 526),roofing,yes,RO242
+boiler lockout on the landing (type 527),heating,no,HE243
+slow bath drain in the back bedroom (type 528),plumbing,no,PL244
+failed outdoor light on the landing (type 529),electrical,no,EL245
+broken window catch on the landing (type 530),joinery,yes,JO246
+mould in the bathroom corner in the stairwell (type 531),damp and mould,no,DA247
+perished seal at the rear of the building (type 532),glazing,no,GL248
+loose ridge tiles in the back bedroom (type 533),roofing,no,RO249
+boiler lockout in the bathroom (type 534),heating,yes,HE250
+seized stopcock in the kitchen (type 535),plumbing,yes,PL251
+chirping smoke alarm at the rear of the building (type 536),electrical,no,EL252
+rotten skirting by the back door (type 537),joinery,yes,JO253
+tide mark on a ground-floor wall in the stairwell (type 538),damp and mould,yes,DA254
+draught at the letterbox in the bathroom (type 539),glazing,no,GL255
+loose ridge tiles above the front door (type 540),roofing,no,RO256
+pressure dropping in the loft (type 541),heating,yes,HE257
+knocking pipes in the stairwell (type 542),plumbing,yes,PL258
+failed outdoor light at the rear of the building (type 543),electrical,yes,EL259
+kitchen unit hinge above the front door (type 544),joinery,yes,JO260
+condensation on a bedroom wall in the kitchen (type 545),damp and mould,no,DA261
+perished seal in the back bedroom (type 546),glazing,yes,GL262
+cracked downpipe by the back door (type 547),roofing,yes,RO263
+noisy pump above the front door (type 548),heating,no,HE264
+seized stopcock by the back door (type 549),plumbing,yes,PL265
+failed outdoor light at the rear of the building (type 550),electrical,no,EL266
+kitchen unit hinge in the kitchen (type 551),joinery,yes,JO267
+tide mark on a ground-floor wall in the loft (type 552),damp and mould,no,DA268
+misted double glazing in the loft (type 553),glazing,yes,GL269
+torn roofing felt above the front door (type 554),roofing,yes,RO270
+pressure dropping in the bathroom (type 555),heating,no,HE271
+dripping tap by the back door (type 556),plumbing,no,PL272
+dead extractor fan on the landing (type 557),electrical,yes,EL273
+broken window catch in the kitchen (type 558),joinery,yes,JO274
+musty smell in the hall by the back door (type 559),damp and mould,no,DA275
+cracked pane by the back door (type 560),glazing,yes,GL276
+torn roofing felt in the back bedroom (type 561),roofing,no,RO277
+boiler lockout in the living room (type 562),heating,yes,HE278
+cistern running in the living room (type 563),plumbing,yes,PL279
+dead extractor fan at the rear of the building (type 564),electrical,no,EL280
+rotten skirting in the kitchen (type 565),joinery,yes,JO281
+mould in the bathroom corner at the rear of the building (type 566),damp and mould,no,DA282
+misted double glazing in the kitchen (type 567),glazing,yes,GL000
+cracked downpipe in the stairwell (type 568),roofing,no,RO001
+boiler lockout in the back bedroom (type 569),heating,yes,HE002
+seized stopcock in the bathroom (type 570),plumbing,no,PL003
+failed outdoor light by the back door (type 571),electrical,yes,EL004
+rotten skirting in the stairwell (type 572),joinery,no,JO005
+condensation on a bedroom wall by the back door (type 573),damp and mould,yes,DA006
+broken trickle vent in the back bedroom (type 574),glazing,yes,GL007
+cracked downpipe in the bathroom (type 575),roofing,no,RO008
+thermostat not responding in the loft (type 576),heating,yes,HE009
+cistern running in the living room (type 577),plumbing,no,PL010
+dead extractor fan in the bathroom (type 578),electrical,no,EL011
+loose stair tread in the stairwell (type 579),joinery,yes,JO012
+black mould behind the wardrobe by the back door (type 580),damp and mould,no,DA013
+broken trickle vent at the rear of the building (type 581),glazing,no,GL014
+blocked gutter in the kitchen (type 582),roofing,no,RO015
+no hot water in the loft (type 583),heating,no,HE016
+slow bath drain in the living room (type 584),plumbing,no,PL017
+dead extractor fan at the rear of the building (type 585),electrical,yes,EL018
+sticking door in the kitchen (type 586),joinery,no,JO019
+condensation on a bedroom wall at the rear of the building (type 587),damp and mould,yes,DA020
+window that will not lock in the back bedroom (type 588),glazing,no,GL021
+loose ridge tiles in the back bedroom (type 589),roofing,no,RO022
+radiator cold at the top above the front door (type 590),heating,yes,HE023
+knocking pipes in the loft (type 591),plumbing,yes,PL024
+scorched socket in the loft (type 592),electrical,no,EL025
+broken window catch by the back door (type 593),joinery,no,JO026
+condensation on a bedroom wall in the back bedroom (type 594),damp and mould,no,DA027
+window that will not lock in the living room (type 595),glazing,yes,GL028
+slipped slates in the bathroom (type 596),roofing,no,RO029
+pressure dropping on the landing (type 597),heating,no,HE030
+seized stopcock in the stairwell (type 598),plumbing,no,PL031
+consumer unit tripping on the landing (type 599),electrical,yes,EL032
+broken window catch on the landing (type 600),joinery,yes,JO033
+musty smell in the hall in the back bedroom (type 601),damp and mould,no,DA034
+broken trickle vent on the landing (type 602),glazing,no,GL035
+lifted flashing in the kitchen (type 603),roofing,yes,RO036
+no hot water at the rear of the building (type 604),heating,no,HE037
+dripping tap in the back bedroom (type 605),plumbing,no,PL038
+scorched socket in the kitchen (type 606),electrical,yes,EL039
+fence panel down above the front door (type 607),joinery,no,JO040
+condensation on a bedroom wall above the front door (type 608),damp and mould,yes,DA041
+perished seal in the stairwell (type 609),glazing,no,GL042
+lifted flashing on the landing (type 610),roofing,yes,RO043
+thermostat not responding in the back bedroom (type 611),heating,yes,HE044
+cistern running in the living room (type 612),plumbing,yes,PL045
+chirping smoke alarm in the loft (type 613),electrical,yes,EL046
+kitchen unit hinge in the living room (type 614),joinery,yes,JO047
+tide mark on a ground-floor wall above the front door (type 615),damp and mould,no,DA048
+perished seal at the rear of the building (type 616),glazing,no,GL049
+loose ridge tiles above the front door (type 617),roofing,no,RO050
+boiler lockout in the kitchen (type 618),heating,no,HE051
+leak under the sink on the landing (type 619),plumbing,yes,PL052
+dead extractor fan in the back bedroom (type 620),electrical,no,EL053
+sticking door in the stairwell (type 621),joinery,no,JO054
+condensation on a bedroom wall in the bathroom (type 622),damp and mould,no,DA055
+window that will not lock in the back bedroom (type 623),glazing,no,GL056
+cracked downpipe by the back door (type 624),roofing,no,RO057
+noisy pump on the landing (type 625),heating,no,HE058
+cistern running by the back door (type 626),plumbing,no,PL059
+lights tripping in the back bedroom (type 627),electrical,no,EL060
+broken window catch in the back bedroom (type 628),joinery,yes,JO061
+musty smell in the hall in the living room (type 629),damp and mould,no,DA062
+perished seal in the back bedroom (type 630),glazing,yes,GL063
+loose ridge tiles in the kitchen (type 631),roofing,yes,RO064
+thermostat not responding in the bathroom (type 632),heating,yes,HE065
+seized stopcock in the loft (type 633),plumbing,yes,PL066
+consumer unit tripping above the front door (type 634),electrical,yes,EL067
+fence panel down in the kitchen (type 635),joinery,no,JO068
+condensation on a bedroom wall above the front door (type 636),damp and mould,no,DA069
+cracked pane in the loft (type 637),glazing,no,GL070
+cracked downpipe in the kitchen (type 638),roofing,yes,RO071
+boiler lockout in the bathroom (type 639),heating,yes,HE072
+knocking pipes in the bathroom (type 640),plumbing,no,PL073
+failed outdoor light in the living room (type 641),electrical,no,EL074
+loose stair tread at the rear of the building (type 642),joinery,yes,JO075
+mould in the bathroom corner in the stairwell (type 643),damp and mould,no,DA076
+perished seal in the back bedroom (type 644),glazing,no,GL077
+torn roofing felt at the rear of the building (type 645),roofing,no,RO078
+radiator cold at the top on the landing (type 646),heating,no,HE079
+dripping tap above the front door (type 647),plumbing,yes,PL080
+dead extractor fan in the kitchen (type 648),electrical,yes,EL081
+rotten skirting at the rear of the building (type 649),joinery,yes,JO082
+mould in the bathroom corner at the rear of the building (type 650),damp and mould,yes,DA083
+perished seal above the front door (type 651),glazing,yes,GL084
+blocked gutter in the living room (type 652),roofing,yes,RO085
+no hot water in the stairwell (type 653),heating,no,HE086
+leak under the sink in the living room (type 654),plumbing,yes,PL087
+dead extractor fan in the loft (type 655),electrical,no,EL088
+sticking door in the back bedroom (type 656),joinery,yes,JO089
+mould in the bathroom corner on the landing (type 657),damp and mould,yes,DA090
+broken trickle vent in the stairwell (type 658),glazing,yes,GL091
+loose ridge tiles at the rear of the building (type 659),roofing,no,RO092
+thermostat not responding in the living room (type 660),heating,yes,HE093
+seized stopcock at the rear of the building (type 661),plumbing,no,PL094
+failed outdoor light on the landing (type 662),electrical,yes,EL095
+broken window catch above the front door (type 663),joinery,no,JO096
+black mould behind the wardrobe in the living room (type 664),damp and mould,no,DA097
+window that will not lock in the back bedroom (type 665),glazing,no,GL098
+loose ridge tiles in the living room (type 666),roofing,no,RO099
+pressure dropping in the bathroom (type 667),heating,yes,HE100
+slow bath drain in the bathroom (type 668),plumbing,no,PL101
+chirping smoke alarm above the front door (type 669),electrical,no,EL102
+fence panel down in the loft (type 670),joinery,no,JO103
+tide mark on a ground-floor wall on the landing (type 671),damp and mould,no,DA104
+broken trickle vent above the front door (type 672),glazing,no,GL105
+loose ridge tiles in the bathroom (type 673),roofing,yes,RO106
+no hot water at the rear of the building (type 674),heating,yes,HE107
+dripping tap by the back door (type 675),plumbing,yes,PL108
+chirping smoke alarm on the landing (type 676),electrical,yes,EL109
+loose stair tread on the landing (type 677),joinery,yes,JO110
+tide mark on a ground-floor wall in the kitchen (type 678),damp and mould,yes,DA111
+window that will not lock in the stairwell (type 679),glazing,yes,GL112
+torn roofing felt in the living room (type 680),roofing,yes,RO113
+radiator cold at the top on the landing (type 681),heating,yes,HE114
+cistern running at the rear of the building (type 682),plumbing,no,PL115
+consumer unit tripping above the front door (type 683),electrical,no,EL116
+kitchen unit hinge by the back door (type 684),joinery,yes,JO117
+damp patch by the window at the rear of the building (type 685),damp and mould,yes,DA118
+draught at the letterbox in the stairwell (type 686),glazing,no,GL119
+blocked gutter in the back bedroom (type 687),roofing,yes,RO120
+radiator cold at the top in the kitchen (type 688),heating,no,HE121
+cistern running above the front door (type 689),plumbing,yes,PL122
+scorched socket by the back door (type 690),electrical,no,EL123

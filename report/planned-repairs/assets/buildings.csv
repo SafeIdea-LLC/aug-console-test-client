@@ -1,0 +1,285 @@
+home_id,address,building_type,floor_area_m2,year_built,heat_loss_w_per_k,unit_code,last_survey_note
+1001,"Flat 01A, Alder Court, Brightwater",terrace,73.7,1890,300,ALD-01A,failed outdoor light by the back door; reported twice before. The job was closed after one visit. We had to stay home two days for one repair.
+1002,"Flat 01B, Birch Row, Brightwater",low-rise flat,63.8,1927,130,BIR-01B,noisy pump in the kitchen; getting worse each week.
+1003,"Flat 01C, Cedar Close, Brightwater",maisonette,70.8,1964,267,CED-01C,"broken trickle vent above the front door; since the cold snap. A temporary fix was made; the cause is still there. It is fine now, thank you."
+1004,"Flat 01D, Damson House, Brightwater",bungalow,109.1,2001,133,DAM-01D,musty smell in the hall above the front door; noticed by the neighbour below. Two visits were needed because the first had no parts. The new part has made a real difference.
+1005,"Flat 01E, Elder Terrace, Brightwater",converted house,76.2,1913,185,ELD-01E,"black mould behind the wardrobe in the living room; getting worse each week. The job was closed after one visit. It is fine now, thank you."
+1006,"Flat 01F, Fennel Walk, Brightwater",mid-rise flat,70.3,1950,149,FEN-01F,blocked gutter at the rear of the building; worse after heavy rain. Two visits were needed because the first had no parts. Nobody told us when they were coming.
+1007,"Flat 01G, Gorse Mews, Brightwater",cottage,59.1,1987,223,GOR-01G,"dripping tap above the front door; first noticed in October. The tenant was out at the first visit, so it was rebooked. We have asked about this three times now."
+1008,"Flat 01H, Hazel Yard, Brightwater",terrace,101.8,1899,191,HAZ-01H,noisy pump in the back bedroom; reported twice before.
+1009,"Flat 01A, Ivy Court, Brightwater",low-rise flat,74.7,1936,94,IVY-01A,damp patch by the window in the bathroom; reported at the annual visit.
+1010,"Flat 01B, Juniper Row, Brightwater",maisonette,98.8,1973,314,JUN-01B,slipped slates by the back door; getting worse each week.
+1011,"Flat 01C, Linden Close, Brightwater",bungalow,107.6,2010,407,LIN-01C,"no hot water by the back door; reported at the annual visit. A temporary fix was made; the cause is still there. It is fine now, thank you."
+1012,"Flat 01D, Maple House, Brightwater",converted house,79.0,1922,294,MAP-01D,lights tripping at the rear of the building; reported at the annual visit.
+1013,"Flat 01E, Nettle Terrace, Brightwater",mid-rise flat,62.9,1959,238,NET-01E,tide mark on a ground-floor wall above the front door; reported at the annual visit. A temporary fix was made; the cause is still there. Nobody told us when they were coming.
+1014,"Flat 01F, Osier Walk, Brightwater",cottage,109.0,1996,192,OSI-01F,pressure dropping by the back door; reported twice before. The job was closed after one visit. It keeps coming back every winter.
+1015,"Flat 01G, Poplar Mews, Brightwater",terrace,60.8,1908,139,POP-01G,mould in the bathroom corner in the kitchen; getting worse each week. Two visits were needed because the first had no parts. It keeps coming back every winter.
+1016,"Flat 01H, Quince Yard, Brightwater",low-rise flat,75.1,1945,337,QUI-01H,"thermostat not responding at the rear of the building; reported at the annual visit. The tenant was out at the first visit, so it was rebooked. Nobody told us when they were coming."
+1017,"Flat 01A, Rowan Court, Brightwater",maisonette,71.7,1982,284,ROW-01A,loose stair tread by the back door; getting worse each week. Two visits were needed because the first had no parts. Nobody told us when they were coming.
+1018,"Flat 01B, Sorrel Row, Brightwater",bungalow,97.3,1894,367,SOR-01B,broken window catch in the kitchen; reported at the annual visit. The fault was traced to the same cause as the last job. The visit was quick and the fitter was polite.
+1019,"Flat 01C, Teasel Close, Brightwater",converted house,55.4,1931,352,TEA-01C,fence panel down in the bathroom; getting worse each week. A temporary fix was made; the cause is still there. The children's room is the worst affected.
+1020,"Flat 01D, Vetch House, Brightwater",mid-rise flat,103.9,1968,110,VET-01D,tide mark on a ground-floor wall in the bathroom; noticed by the neighbour below.
+1021,"Flat 01E, Willow Terrace, Brightwater",cottage,98.7,2005,183,WIL-01E,knocking pipes in the stairwell; since the cold snap. A temporary fix was made; the cause is still there. The children's room is the worst affected.
+1022,"Flat 01F, Yarrow Walk, Brightwater",terrace,46.7,1917,372,YAR-01F,knocking pipes in the bathroom; worse after heavy rain.
+1023,"Flat 01G, Aspen Mews, Brightwater",low-rise flat,76.8,1954,186,ASP-01G,noisy pump in the stairwell; reported at the annual visit. Parts were ordered and a return visit booked. The visit was quick and the fitter was polite.
+1024,"Flat 01H, Bramble Yard, Brightwater",maisonette,95.9,1991,229,BRA-01H,dripping tap in the bathroom; since the cold snap.
+1025,"Flat 01A, Clover Court, Brightwater",bungalow,94.3,1903,370,CLO-01A,cistern running in the bathroom; getting worse each week. Two visits were needed because the first had no parts. The visit was quick and the fitter was polite.
+1026,"Flat 01B, Heather Row, Brightwater",converted house,61.9,1940,294,HEA-01B,failed outdoor light above the front door; reported at the annual visit. The repair was done and photographed for the file. The children's room is the worst affected.
+1027,"Flat 01C, Larch Close, Brightwater",mid-rise flat,90.0,1977,160,LAR-01C,condensation on a bedroom wall in the back bedroom; back again after last winter's fix.
+1028,"Flat 01D, Medlar House, Brightwater",cottage,72.3,2014,367,MED-01D,radiator cold at the top in the kitchen; noticed by the neighbour below.
+1029,"Flat 01E, Spindle Terrace, Brightwater",terrace,94.3,1926,177,SPI-01E,leak under the sink in the back bedroom; first noticed in October. A temporary fix was made; the cause is still there. We have asked about this three times now.
+1030,"Flat 01F, Thorn Walk, Brightwater",low-rise flat,48.5,1963,343,THO-01F,sticking door in the stairwell; back again after last winter's fix.
+1031,"Flat 01G, Wych Mews, Brightwater",maisonette,60.9,2000,373,WYC-01G,noisy pump in the kitchen; noticed by the neighbour below.
+1032,"Flat 02H, Alder Court, Brightwater",terrace,96.8,1890,336,ALD-02H,"perished seal in the living room; reported at the annual visit. Parts were ordered and a return visit booked. It is fine now, thank you."
+1033,"Flat 02A, Birch Row, Brightwater",low-rise flat,39.9,1927,312,BIR-02A,slipped slates in the back bedroom; back again after last winter's fix.
+1034,"Flat 02B, Cedar Close, Brightwater",maisonette,41.4,1964,328,CED-02B,kitchen unit hinge at the rear of the building; since the cold snap. The fault was traced to the same cause as the last job. We have asked about this three times now.
+1035,"Flat 02C, Damson House, Brightwater",bungalow,87.5,2001,371,DAM-02C,noisy pump at the rear of the building; worse after heavy rain.
+1036,"Flat 02D, Elder Terrace, Brightwater",converted house,56.9,1913,120,ELD-02D,damp patch by the window in the stairwell; reported twice before.
+1037,"Flat 02E, Fennel Walk, Brightwater",mid-rise flat,100.6,1950,141,FEN-02E,cracked downpipe in the back bedroom; getting worse each week.
+1038,"Flat 02F, Gorse Mews, Brightwater",cottage,94.2,1987,227,GOR-02F,"dripping tap in the kitchen; worse after heavy rain. The fault was traced to the same cause as the last job. It is fine now, thank you."
+1039,"Flat 02G, Hazel Yard, Brightwater",terrace,96.7,1899,211,HAZ-02G,cracked downpipe in the bathroom; reported at the annual visit.
+1040,"Flat 02H, Ivy Court, Brightwater",low-rise flat,59.8,1936,333,IVY-02H,torn roofing felt in the living room; reported twice before. Parts were ordered and a return visit booked. We would rather it was fixed properly once.
+1041,"Flat 02A, Juniper Row, Brightwater",maisonette,76.8,1973,109,JUN-02A,scorched socket by the back door; getting worse each week. The fault was traced to the same cause as the last job. Nobody told us when they were coming.
+1042,"Flat 02B, Linden Close, Brightwater",bungalow,107.3,2010,140,LIN-02B,perished seal in the living room; first noticed in October.
+1043,"Flat 02C, Maple House, Brightwater",converted house,51.5,1922,95,MAP-02C,rotten skirting on the landing; reported twice before. Two visits were needed because the first had no parts. Nobody told us when they were coming.
+1044,"Flat 02D, Nettle Terrace, Brightwater",mid-rise flat,95.5,1959,319,NET-02D,loose stair tread in the kitchen; getting worse each week. Parts were ordered and a return visit booked. The children's room is the worst affected.
+1045,"Flat 02E, Osier Walk, Brightwater",cottage,52.7,1996,124,OSI-02E,noisy pump in the bathroom; reported at the annual visit.
+1046,"Flat 02F, Poplar Mews, Brightwater",terrace,96.7,1908,315,POP-02F,fence panel down by the back door; since the cold snap.
+1047,"Flat 02G, Quince Yard, Brightwater",low-rise flat,88.0,1945,413,QUI-02G,rotten skirting in the back bedroom; reported twice before. A temporary fix was made; the cause is still there. We had to stay home two days for one repair.
+1048,"Flat 02H, Rowan Court, Brightwater",maisonette,78.3,1982,270,ROW-02H,rotten skirting by the back door; reported twice before. The repair was done and photographed for the file. The children's room is the worst affected.
+1049,"Flat 02A, Sorrel Row, Brightwater",bungalow,85.4,1894,251,SOR-02A,cracked pane in the stairwell; reported twice before.
+1050,"Flat 02B, Teasel Close, Brightwater",converted house,101.8,1931,365,TEA-02B,"black mould behind the wardrobe in the living room; back again after last winter's fix. The tenant was out at the first visit, so it was rebooked. It keeps coming back every winter."
+1051,"Flat 02C, Vetch House, Brightwater",mid-rise flat,103.8,1968,104,VET-02C,cistern running in the kitchen; noticed by the neighbour below.
+1052,"Flat 02D, Willow Terrace, Brightwater",cottage,94.8,2005,270,WIL-02D,loose stair tread in the loft; getting worse each week. Parts were ordered and a return visit booked. The visit was quick and the fitter was polite.
+1053,"Flat 02E, Yarrow Walk, Brightwater",terrace,55.7,1917,414,YAR-02E,noisy pump in the stairwell; reported twice before.
+1054,"Flat 02F, Aspen Mews, Brightwater",low-rise flat,64.6,1954,390,ASP-02F,chirping smoke alarm in the bathroom; back again after last winter's fix.
+1055,"Flat 02G, Bramble Yard, Brightwater",maisonette,90.6,1991,141,BRA-02G,dead extractor fan in the kitchen; getting worse each week.
+1056,"Flat 02H, Clover Court, Brightwater",bungalow,41.0,1903,392,CLO-02H,slow bath drain in the kitchen; reported at the annual visit. The fault was traced to the same cause as the last job. It took a month to hear anything.
+1057,"Flat 02A, Heather Row, Brightwater",converted house,80.8,1940,187,HEA-02A,slipped slates by the back door; getting worse each week.
+1058,"Flat 02B, Larch Close, Brightwater",mid-rise flat,107.6,1977,121,LAR-02B,fence panel down on the landing; since the cold snap.
+1059,"Flat 02C, Medlar House, Brightwater",cottage,102.5,2014,379,MED-02C,broken trickle vent on the landing; getting worse each week.
+1060,"Flat 02D, Spindle Terrace, Brightwater",terrace,72.9,1926,334,SPI-02D,"mould in the bathroom corner above the front door; reported twice before. The tenant was out at the first visit, so it was rebooked. It keeps coming back every winter."
+1061,"Flat 02E, Thorn Walk, Brightwater",low-rise flat,40.5,1963,239,THO-02E,blocked gutter by the back door; back again after last winter's fix.
+1062,"Flat 02F, Wych Mews, Brightwater",maisonette,38.9,2000,262,WYC-02F,"fence panel down in the stairwell; getting worse each week. The tenant was out at the first visit, so it was rebooked. We would rather it was fixed properly once."
+1063,"Flat 03G, Alder Court, Brightwater",terrace,94.5,1890,393,ALD-03G,torn roofing felt on the landing; since the cold snap. The fault was traced to the same cause as the last job. We had to stay home two days for one repair.
+1064,"Flat 03H, Birch Row, Brightwater",low-rise flat,49.5,1927,350,BIR-03H,"misted double glazing in the bathroom; since the cold snap. The tenant was out at the first visit, so it was rebooked. The visit was quick and the fitter was polite."
+1065,"Flat 03A, Cedar Close, Brightwater",maisonette,47.2,1964,418,CED-03A,noisy pump in the living room; worse after heavy rain.
+1066,"Flat 03B, Damson House, Brightwater",bungalow,86.9,2001,239,DAM-03B,rotten skirting at the rear of the building; since the cold snap.
+1067,"Flat 03C, Elder Terrace, Brightwater",converted house,70.5,1913,272,ELD-03C,mould in the bathroom corner above the front door; worse after heavy rain.
+1068,"Flat 03D, Fennel Walk, Brightwater",mid-rise flat,110.2,1950,309,FEN-03D,window that will not lock on the landing; reported twice before.
+1069,"Flat 03E, Gorse Mews, Brightwater",cottage,74.1,1987,402,GOR-03E,mould in the bathroom corner on the landing; reported at the annual visit. A temporary fix was made; the cause is still there. The new part has made a real difference.
+1070,"Flat 03F, Hazel Yard, Brightwater",terrace,79.4,1899,367,HAZ-03F,thermostat not responding in the kitchen; first noticed in October. The job was closed after one visit. Nobody told us when they were coming.
+1071,"Flat 03G, Ivy Court, Brightwater",low-rise flat,43.8,1936,312,IVY-03G,slipped slates in the stairwell; getting worse each week.
+1072,"Flat 03H, Juniper Row, Brightwater",maisonette,98.1,1973,166,JUN-03H,blocked gutter by the back door; first noticed in October. Parts were ordered and a return visit booked. Nobody told us when they were coming.
+1073,"Flat 03A, Linden Close, Brightwater",bungalow,97.5,2010,235,LIN-03A,kitchen unit hinge in the stairwell; noticed by the neighbour below. A temporary fix was made; the cause is still there. The children's room is the worst affected.
+1074,"Flat 03B, Maple House, Brightwater",converted house,93.6,1922,335,MAP-03B,cracked downpipe at the rear of the building; since the cold snap.
+1075,"Flat 03C, Nettle Terrace, Brightwater",mid-rise flat,68.4,1959,360,NET-03C,dripping tap in the living room; first noticed in October.
+1076,"Flat 03D, Osier Walk, Brightwater",cottage,84.5,1996,250,OSI-03D,slow bath drain in the stairwell; reported at the annual visit. The contractor attended and made it safe. It took a month to hear anything.
+1077,"Flat 03E, Poplar Mews, Brightwater",terrace,64.4,1908,355,POP-03E,blocked gutter in the loft; since the cold snap.
+1078,"Flat 03F, Quince Yard, Brightwater",low-rise flat,69.0,1945,153,QUI-03F,thermostat not responding in the bathroom; getting worse each week. Two visits were needed because the first had no parts. It took a month to hear anything.
+1079,"Flat 03G, Rowan Court, Brightwater",maisonette,68.1,1982,333,ROW-03G,sticking door in the living room; back again after last winter's fix.
+1080,"Flat 03H, Sorrel Row, Brightwater",bungalow,86.4,1894,121,SOR-03H,draught at the letterbox in the back bedroom; first noticed in October. The repair was done and photographed for the file. It took a month to hear anything.
+1081,"Flat 03A, Teasel Close, Brightwater",converted house,94.8,1931,323,TEA-03A,broken trickle vent in the kitchen; back again after last winter's fix.
+1082,"Flat 03B, Vetch House, Brightwater",mid-rise flat,59.5,1968,160,VET-03B,loose ridge tiles in the back bedroom; reported twice before. A temporary fix was made; the cause is still there. We have asked about this three times now.
+1083,"Flat 03C, Willow Terrace, Brightwater",cottage,72.5,2005,210,WIL-03C,"seized stopcock in the loft; reported twice before. The tenant was out at the first visit, so it was rebooked. It took a month to hear anything."
+1084,"Flat 03D, Yarrow Walk, Brightwater",terrace,39.7,1917,239,YAR-03D,"perished seal at the rear of the building; noticed by the neighbour below. The job was closed after one visit. It is fine now, thank you."
+1085,"Flat 03E, Aspen Mews, Brightwater",low-rise flat,98.1,1954,395,ASP-03E,damp patch by the window in the kitchen; reported twice before.
+1086,"Flat 03F, Bramble Yard, Brightwater",maisonette,59.3,1991,157,BRA-03F,perished seal in the stairwell; back again after last winter's fix.
+1087,"Flat 03G, Clover Court, Brightwater",bungalow,73.6,1903,296,CLO-03G,"torn roofing felt in the loft; first noticed in October. The tenant was out at the first visit, so it was rebooked. We would rather it was fixed properly once."
+1088,"Flat 03H, Heather Row, Brightwater",converted house,79.7,1940,261,HEA-03H,damp patch by the window at the rear of the building; getting worse each week. The fault was traced to the same cause as the last job. We have asked about this three times now.
+1089,"Flat 03A, Larch Close, Brightwater",mid-rise flat,89.5,1977,139,LAR-03A,broken window catch in the kitchen; reported twice before.
+1090,"Flat 03B, Medlar House, Brightwater",cottage,58.4,2014,385,MED-03B,dead extractor fan above the front door; back again after last winter's fix.
+1091,"Flat 03C, Spindle Terrace, Brightwater",terrace,67.6,1926,262,SPI-03C,torn roofing felt in the bathroom; reported twice before. A temporary fix was made; the cause is still there. Nobody told us when they were coming.
+1092,"Flat 03D, Thorn Walk, Brightwater",low-rise flat,48.6,1963,269,THO-03D,leak under the sink in the living room; reported at the annual visit.
+1093,"Flat 03E, Wych Mews, Brightwater",maisonette,108.2,2000,178,WYC-03E,seized stopcock by the back door; first noticed in October. A temporary fix was made; the cause is still there. It took a month to hear anything.
+1094,"Flat 04F, Alder Court, Brightwater",terrace,83.2,1890,293,ALD-04F,consumer unit tripping in the living room; since the cold snap.
+1095,"Flat 04G, Birch Row, Brightwater",low-rise flat,38.0,1927,381,BIR-04G,damp patch by the window on the landing; getting worse each week.
+1096,"Flat 04H, Cedar Close, Brightwater",maisonette,51.6,1964,230,CED-04H,cracked downpipe in the back bedroom; worse after heavy rain.
+1097,"Flat 04A, Damson House, Brightwater",bungalow,67.1,2001,243,DAM-04A,chirping smoke alarm in the loft; since the cold snap.
+1098,"Flat 04B, Elder Terrace, Brightwater",converted house,111.6,1913,269,ELD-04B,rotten skirting in the kitchen; reported twice before.
+1099,"Flat 04C, Fennel Walk, Brightwater",mid-rise flat,40.7,1950,369,FEN-04C,no hot water at the rear of the building; back again after last winter's fix. A temporary fix was made; the cause is still there. It keeps coming back every winter.
+1100,"Flat 04D, Gorse Mews, Brightwater",cottage,70.1,1987,102,GOR-04D,dead extractor fan in the stairwell; first noticed in October.
+1101,"Flat 04E, Hazel Yard, Brightwater",terrace,67.4,1899,125,HAZ-04E,"consumer unit tripping at the rear of the building; noticed by the neighbour below. The tenant was out at the first visit, so it was rebooked. We would rather it was fixed properly once."
+1102,"Flat 04F, Ivy Court, Brightwater",low-rise flat,49.5,1936,267,IVY-04F,"misted double glazing in the bathroom; since the cold snap. The tenant was out at the first visit, so it was rebooked. We had to stay home two days for one repair."
+1103,"Flat 04G, Juniper Row, Brightwater",maisonette,58.1,1973,294,JUN-04G,lifted flashing in the kitchen; since the cold snap. A temporary fix was made; the cause is still there. We had to stay home two days for one repair.
+1104,"Flat 04H, Linden Close, Brightwater",bungalow,65.9,2010,384,LIN-04H,boiler lockout in the loft; reported twice before. The fault was traced to the same cause as the last job. It took a month to hear anything.
+1105,"Flat 04A, Maple House, Brightwater",converted house,104.4,1922,419,MAP-04A,black mould behind the wardrobe by the back door; worse after heavy rain. Parts were ordered and a return visit booked. The new part has made a real difference.
+1106,"Flat 04B, Nettle Terrace, Brightwater",mid-rise flat,65.0,1959,212,NET-04B,"loose stair tread in the stairwell; reported twice before. The tenant was out at the first visit, so it was rebooked. The visit was quick and the fitter was polite."
+1107,"Flat 04C, Osier Walk, Brightwater",cottage,44.7,1996,393,OSI-04C,blocked gutter in the stairwell; getting worse each week. A temporary fix was made; the cause is still there. It took a month to hear anything.
+1108,"Flat 04D, Poplar Mews, Brightwater",terrace,77.3,1908,272,POP-04D,condensation on a bedroom wall by the back door; reported twice before. Parts were ordered and a return visit booked. We would rather it was fixed properly once.
+1109,"Flat 04E, Quince Yard, Brightwater",low-rise flat,42.5,1945,170,QUI-04E,window that will not lock in the bathroom; noticed by the neighbour below.
+1110,"Flat 04F, Rowan Court, Brightwater",maisonette,104.1,1982,276,ROW-04F,musty smell in the hall in the living room; noticed by the neighbour below.
+1111,"Flat 04G, Sorrel Row, Brightwater",bungalow,76.4,1894,362,SOR-04G,damp patch by the window by the back door; since the cold snap. The contractor attended and made it safe. We had to stay home two days for one repair.
+1112,"Flat 04H, Teasel Close, Brightwater",converted house,46.1,1931,237,TEA-04H,thermostat not responding on the landing; since the cold snap.
+1113,"Flat 04A, Vetch House, Brightwater",mid-rise flat,43.1,1968,303,VET-04A,blocked gutter in the back bedroom; worse after heavy rain.
+1114,"Flat 04B, Willow Terrace, Brightwater",cottage,65.1,2005,141,WIL-04B,rotten skirting on the landing; reported twice before. Parts were ordered and a return visit booked. We have asked about this three times now.
+1115,"Flat 04C, Yarrow Walk, Brightwater",terrace,45.9,1917,115,YAR-04C,thermostat not responding in the living room; back again after last winter's fix.
+1116,"Flat 04D, Aspen Mews, Brightwater",low-rise flat,40.8,1954,237,ASP-04D,damp patch by the window on the landing; noticed by the neighbour below.
+1117,"Flat 04E, Bramble Yard, Brightwater",maisonette,92.5,1991,358,BRA-04E,misted double glazing in the kitchen; reported twice before. The job was closed after one visit. It keeps coming back every winter.
+1118,"Flat 04F, Clover Court, Brightwater",bungalow,96.3,1903,358,CLO-04F,loose ridge tiles in the bathroom; noticed by the neighbour below. The contractor attended and made it safe. The children's room is the worst affected.
+1119,"Flat 04G, Heather Row, Brightwater",converted house,68.9,1940,100,HEA-04G,dripping tap above the front door; first noticed in October.
+1120,"Flat 04H, Larch Close, Brightwater",mid-rise flat,104.4,1977,108,LAR-04H,broken trickle vent in the kitchen; reported twice before. The repair was done and photographed for the file. Nobody told us when they were coming.
+1121,"Flat 04A, Medlar House, Brightwater",cottage,51.1,2014,299,MED-04A,lights tripping by the back door; back again after last winter's fix. The fault was traced to the same cause as the last job. The visit was quick and the fitter was polite.
+1122,"Flat 04B, Spindle Terrace, Brightwater",terrace,75.8,1926,396,SPI-04B,failed outdoor light in the loft; reported twice before.
+1123,"Flat 04C, Thorn Walk, Brightwater",low-rise flat,86.6,1963,403,THO-04C,noisy pump in the back bedroom; reported at the annual visit. The contractor attended and made it safe. The visit was quick and the fitter was polite.
+1124,"Flat 04D, Wych Mews, Brightwater",maisonette,41.0,2000,266,WYC-04D,window that will not lock in the back bedroom; since the cold snap. Parts were ordered and a return visit booked. The new part has made a real difference.
+1125,"Flat 05E, Alder Court, Brightwater",terrace,73.8,1890,151,ALD-05E,dripping tap in the living room; back again after last winter's fix.
+1126,"Flat 05F, Birch Row, Brightwater",low-rise flat,66.2,1927,235,BIR-05F,"consumer unit tripping in the kitchen; getting worse each week. The repair was done and photographed for the file. It is fine now, thank you."
+1127,"Flat 05G, Cedar Close, Brightwater",maisonette,68.2,1964,297,CED-05G,slipped slates in the living room; since the cold snap.
+1128,"Flat 05H, Damson House, Brightwater",bungalow,89.3,2001,151,DAM-05H,musty smell in the hall in the bathroom; since the cold snap.
+1129,"Flat 05A, Elder Terrace, Brightwater",converted house,49.0,1913,195,ELD-05A,rotten skirting by the back door; getting worse each week. A temporary fix was made; the cause is still there. The children's room is the worst affected.
+1130,"Flat 05B, Fennel Walk, Brightwater",mid-rise flat,53.4,1950,311,FEN-05B,cracked downpipe by the back door; getting worse each week. The repair was done and photographed for the file. We had to stay home two days for one repair.
+1131,"Flat 05C, Gorse Mews, Brightwater",cottage,89.3,1987,191,GOR-05C,"black mould behind the wardrobe in the kitchen; worse after heavy rain. The contractor attended and made it safe. It is fine now, thank you."
+1132,"Flat 05D, Hazel Yard, Brightwater",terrace,60.9,1899,384,HAZ-05D,dripping tap in the stairwell; reported twice before. A temporary fix was made; the cause is still there. The children's room is the worst affected.
+1133,"Flat 05E, Ivy Court, Brightwater",low-rise flat,78.1,1936,365,IVY-05E,slow bath drain at the rear of the building; worse after heavy rain.
+1134,"Flat 05F, Juniper Row, Brightwater",maisonette,92.6,1973,244,JUN-05F,musty smell in the hall in the living room; noticed by the neighbour below. The contractor attended and made it safe. We would rather it was fixed properly once.
+1135,"Flat 05G, Linden Close, Brightwater",bungalow,110.3,2010,202,LIN-05G,no hot water in the back bedroom; since the cold snap. Parts were ordered and a return visit booked. We had to stay home two days for one repair.
+1136,"Flat 05H, Maple House, Brightwater",converted house,66.0,1922,278,MAP-05H,dripping tap in the stairwell; noticed by the neighbour below. The fault was traced to the same cause as the last job. It took a month to hear anything.
+1137,"Flat 05A, Nettle Terrace, Brightwater",mid-rise flat,38.2,1959,187,NET-05A,"lifted flashing at the rear of the building; getting worse each week. Parts were ordered and a return visit booked. It is fine now, thank you."
+1138,"Flat 05B, Osier Walk, Brightwater",cottage,72.4,1996,309,OSI-05B,cracked pane by the back door; worse after heavy rain.
+1139,"Flat 05C, Poplar Mews, Brightwater",terrace,42.1,1908,379,POP-05C,dripping tap in the living room; back again after last winter's fix.
+1140,"Flat 05D, Quince Yard, Brightwater",low-rise flat,88.8,1945,111,QUI-05D,cracked downpipe at the rear of the building; since the cold snap. The fault was traced to the same cause as the last job. It keeps coming back every winter.
+1141,"Flat 05E, Rowan Court, Brightwater",maisonette,59.7,1982,362,ROW-05E,rotten skirting at the rear of the building; worse after heavy rain.
+1142,"Flat 05F, Sorrel Row, Brightwater",bungalow,64.7,1894,125,SOR-05F,knocking pipes in the back bedroom; getting worse each week.
+1143,"Flat 05G, Teasel Close, Brightwater",converted house,43.1,1931,289,TEA-05G,rotten skirting above the front door; since the cold snap.
+1144,"Flat 05H, Vetch House, Brightwater",mid-rise flat,53.6,1968,149,VET-05H,mould in the bathroom corner on the landing; first noticed in October.
+1145,"Flat 05A, Willow Terrace, Brightwater",cottage,70.5,2005,187,WIL-05A,dripping tap by the back door; getting worse each week. The fault was traced to the same cause as the last job. It keeps coming back every winter.
+1146,"Flat 05B, Yarrow Walk, Brightwater",terrace,53.5,1917,96,YAR-05B,"no hot water in the bathroom; first noticed in October. The tenant was out at the first visit, so it was rebooked. Nobody told us when they were coming."
+1147,"Flat 05C, Aspen Mews, Brightwater",low-rise flat,72.6,1954,187,ASP-05C,"tide mark on a ground-floor wall in the back bedroom; reported twice before. Two visits were needed because the first had no parts. It is fine now, thank you."
+1148,"Flat 05D, Bramble Yard, Brightwater",maisonette,60.6,1991,381,BRA-05D,rotten skirting in the back bedroom; back again after last winter's fix.
+1149,"Flat 05E, Clover Court, Brightwater",bungalow,103.2,1903,405,CLO-05E,musty smell in the hall by the back door; noticed by the neighbour below.
+1150,"Flat 05F, Heather Row, Brightwater",converted house,102.9,1940,128,HEA-05F,chirping smoke alarm in the back bedroom; reported at the annual visit.
+1151,"Flat 05G, Larch Close, Brightwater",mid-rise flat,89.3,1977,326,LAR-05G,knocking pipes by the back door; reported at the annual visit. The job was closed after one visit. It keeps coming back every winter.
+1152,"Flat 05H, Medlar House, Brightwater",cottage,49.1,2014,396,MED-05H,seized stopcock in the bathroom; worse after heavy rain. Parts were ordered and a return visit booked. We would rather it was fixed properly once.
+1153,"Flat 05A, Spindle Terrace, Brightwater",terrace,85.0,1926,395,SPI-05A,cistern running in the bathroom; back again after last winter's fix.
+1154,"Flat 05B, Thorn Walk, Brightwater",low-rise flat,68.5,1963,135,THO-05B,cistern running in the stairwell; since the cold snap. A temporary fix was made; the cause is still there. It took a month to hear anything.
+1155,"Flat 05C, Wych Mews, Brightwater",maisonette,51.3,2000,374,WYC-05C,"dripping tap in the back bedroom; worse after heavy rain. The contractor attended and made it safe. It is fine now, thank you."
+1156,"Flat 06D, Alder Court, Brightwater",terrace,41.3,1890,153,ALD-06D,no hot water on the landing; reported at the annual visit. Parts were ordered and a return visit booked. It took a month to hear anything.
+1157,"Flat 06E, Birch Row, Brightwater",low-rise flat,58.1,1927,371,BIR-06E,sticking door by the back door; reported twice before.
+1158,"Flat 06F, Cedar Close, Brightwater",maisonette,107.1,1964,254,CED-06F,seized stopcock in the back bedroom; noticed by the neighbour below.
+1159,"Flat 06G, Damson House, Brightwater",bungalow,69.8,2001,145,DAM-06G,noisy pump in the back bedroom; reported twice before. Parts were ordered and a return visit booked. The new part has made a real difference.
+1160,"Flat 06H, Elder Terrace, Brightwater",converted house,53.5,1913,414,ELD-06H,consumer unit tripping in the bathroom; since the cold snap.
+1161,"Flat 06A, Fennel Walk, Brightwater",mid-rise flat,100.8,1950,115,FEN-06A,blocked gutter on the landing; since the cold snap.
+1162,"Flat 06B, Gorse Mews, Brightwater",cottage,78.1,1987,369,GOR-06B,lifted flashing above the front door; since the cold snap.
+1163,"Flat 06C, Hazel Yard, Brightwater",terrace,76.3,1899,346,HAZ-06C,cracked downpipe in the kitchen; reported twice before. The job was closed after one visit. It keeps coming back every winter.
+1164,"Flat 06D, Ivy Court, Brightwater",low-rise flat,41.9,1936,263,IVY-06D,"blocked gutter in the back bedroom; worse after heavy rain. The job was closed after one visit. It is fine now, thank you."
+1165,"Flat 06E, Juniper Row, Brightwater",maisonette,65.6,1973,102,JUN-06E,"cracked pane in the living room; worse after heavy rain. The tenant was out at the first visit, so it was rebooked. The new part has made a real difference."
+1166,"Flat 06F, Linden Close, Brightwater",bungalow,48.2,2010,340,LIN-06F,blocked gutter at the rear of the building; noticed by the neighbour below.
+1167,"Flat 06G, Maple House, Brightwater",converted house,93.6,1922,108,MAP-06G,draught at the letterbox in the back bedroom; getting worse each week.
+1168,"Flat 06H, Nettle Terrace, Brightwater",mid-rise flat,99.9,1959,201,NET-06H,dead extractor fan in the back bedroom; since the cold snap.
+1169,"Flat 06A, Osier Walk, Brightwater",cottage,54.2,1996,350,OSI-06A,knocking pipes in the back bedroom; back again after last winter's fix. The job was closed after one visit. It took a month to hear anything.
+1170,"Flat 06B, Poplar Mews, Brightwater",terrace,56.5,1908,268,POP-06B,cistern running in the bathroom; reported twice before.
+1171,"Flat 06C, Quince Yard, Brightwater",low-rise flat,70.9,1945,267,QUI-06C,dead extractor fan in the stairwell; worse after heavy rain. The contractor attended and made it safe. The new part has made a real difference.
+1172,"Flat 06D, Rowan Court, Brightwater",maisonette,79.9,1982,405,ROW-06D,tide mark on a ground-floor wall by the back door; reported at the annual visit.
+1173,"Flat 06E, Sorrel Row, Brightwater",bungalow,81.6,1894,356,SOR-06E,failed outdoor light in the kitchen; getting worse each week. The repair was done and photographed for the file. It keeps coming back every winter.
+1174,"Flat 06F, Teasel Close, Brightwater",converted house,47.8,1931,175,TEA-06F,lifted flashing above the front door; first noticed in October. A temporary fix was made; the cause is still there. We would rather it was fixed properly once.
+1175,"Flat 06G, Vetch House, Brightwater",mid-rise flat,66.1,1968,369,VET-06G,mould in the bathroom corner above the front door; getting worse each week.
+1176,"Flat 06H, Willow Terrace, Brightwater",cottage,80.2,2005,332,WIL-06H,noisy pump in the living room; reported twice before. The fault was traced to the same cause as the last job. It keeps coming back every winter.
+1177,"Flat 06A, Yarrow Walk, Brightwater",terrace,64.0,1917,107,YAR-06A,slow bath drain above the front door; reported twice before.
+1178,"Flat 06B, Aspen Mews, Brightwater",low-rise flat,111.2,1954,231,ASP-06B,cracked pane in the stairwell; reported twice before.
+1179,"Flat 06C, Bramble Yard, Brightwater",maisonette,96.0,1991,160,BRA-06C,"damp patch by the window at the rear of the building; noticed by the neighbour below. The fault was traced to the same cause as the last job. It is fine now, thank you."
+1180,"Flat 06D, Clover Court, Brightwater",bungalow,50.3,1903,230,CLO-06D,"torn roofing felt by the back door; worse after heavy rain. The tenant was out at the first visit, so it was rebooked. The visit was quick and the fitter was polite."
+1181,"Flat 06E, Heather Row, Brightwater",converted house,88.4,1940,303,HEA-06E,broken window catch at the rear of the building; since the cold snap. The fault was traced to the same cause as the last job. We would rather it was fixed properly once.
+1182,"Flat 06F, Larch Close, Brightwater",mid-rise flat,62.0,1977,394,LAR-06F,torn roofing felt on the landing; first noticed in October. The fault was traced to the same cause as the last job. We would rather it was fixed properly once.
+1183,"Flat 06G, Medlar House, Brightwater",cottage,83.1,2014,371,MED-06G,mould in the bathroom corner in the living room; since the cold snap.
+1184,"Flat 06H, Spindle Terrace, Brightwater",terrace,44.9,1926,375,SPI-06H,"perished seal in the loft; reported twice before. The tenant was out at the first visit, so it was rebooked. We have asked about this three times now."
+1185,"Flat 06A, Thorn Walk, Brightwater",low-rise flat,50.1,1963,220,THO-06A,"loose ridge tiles in the loft; reported twice before. The tenant was out at the first visit, so it was rebooked. Nobody told us when they were coming."
+1186,"Flat 06B, Wych Mews, Brightwater",maisonette,54.4,2000,309,WYC-06B,mould in the bathroom corner in the stairwell; back again after last winter's fix. The contractor attended and made it safe. It took a month to hear anything.
+1187,"Flat 07C, Alder Court, Brightwater",terrace,72.1,1890,253,ALD-07C,failed outdoor light at the rear of the building; first noticed in October. The job was closed after one visit. We would rather it was fixed properly once.
+1188,"Flat 07D, Birch Row, Brightwater",low-rise flat,84.7,1927,150,BIR-07D,broken window catch in the loft; reported at the annual visit. The job was closed after one visit. Nobody told us when they were coming.
+1189,"Flat 07E, Cedar Close, Brightwater",maisonette,103.6,1964,306,CED-07E,loose ridge tiles in the living room; noticed by the neighbour below. The fault was traced to the same cause as the last job. The visit was quick and the fitter was polite.
+1190,"Flat 07F, Damson House, Brightwater",bungalow,40.6,2001,233,DAM-07F,leak under the sink on the landing; reported twice before.
+1191,"Flat 07G, Elder Terrace, Brightwater",converted house,43.2,1913,261,ELD-07G,broken trickle vent at the rear of the building; noticed by the neighbour below.
+1192,"Flat 07H, Fennel Walk, Brightwater",mid-rise flat,66.4,1950,344,FEN-07H,broken trickle vent on the landing; reported at the annual visit.
+1193,"Flat 07A, Gorse Mews, Brightwater",cottage,71.5,1987,283,GOR-07A,torn roofing felt in the loft; since the cold snap. The contractor attended and made it safe. The new part has made a real difference.
+1194,"Flat 07B, Hazel Yard, Brightwater",terrace,106.4,1899,241,HAZ-07B,consumer unit tripping at the rear of the building; reported at the annual visit. Two visits were needed because the first had no parts. Nobody told us when they were coming.
+1195,"Flat 07C, Ivy Court, Brightwater",low-rise flat,72.2,1936,393,IVY-07C,condensation on a bedroom wall above the front door; since the cold snap. A temporary fix was made; the cause is still there. The children's room is the worst affected.
+1196,"Flat 07D, Juniper Row, Brightwater",maisonette,88.2,1973,393,JUN-07D,"slow bath drain at the rear of the building; worse after heavy rain. The repair was done and photographed for the file. It is fine now, thank you."
+1197,"Flat 07E, Linden Close, Brightwater",bungalow,109.4,2010,156,LIN-07E,dead extractor fan in the back bedroom; back again after last winter's fix.
+1198,"Flat 07F, Maple House, Brightwater",converted house,52.4,1922,190,MAP-07F,cistern running in the stairwell; first noticed in October. The fault was traced to the same cause as the last job. It keeps coming back every winter.
+1199,"Flat 07G, Nettle Terrace, Brightwater",mid-rise flat,99.3,1959,416,NET-07G,mould in the bathroom corner by the back door; reported twice before.
+1200,"Flat 07H, Osier Walk, Brightwater",cottage,108.7,1996,123,OSI-07H,draught at the letterbox in the loft; getting worse each week.
+1201,"Flat 07A, Poplar Mews, Brightwater",terrace,38.9,1908,276,POP-07A,condensation on a bedroom wall in the stairwell; reported at the annual visit. The fault was traced to the same cause as the last job. It keeps coming back every winter.
+1202,"Flat 07B, Quince Yard, Brightwater",low-rise flat,97.4,1945,288,QUI-07B,tide mark on a ground-floor wall by the back door; back again after last winter's fix.
+1203,"Flat 07C, Rowan Court, Brightwater",maisonette,100.2,1982,119,ROW-07C,loose stair tread above the front door; back again after last winter's fix. A temporary fix was made; the cause is still there. We have asked about this three times now.
+1204,"Flat 07D, Sorrel Row, Brightwater",bungalow,48.6,1894,406,SOR-07D,mould in the bathroom corner at the rear of the building; reported twice before.
+1205,"Flat 07E, Teasel Close, Brightwater",converted house,93.6,1931,248,TEA-07E,dead extractor fan above the front door; back again after last winter's fix.
+1206,"Flat 07F, Vetch House, Brightwater",mid-rise flat,40.1,1968,326,VET-07F,scorched socket above the front door; noticed by the neighbour below.
+1207,"Flat 07G, Willow Terrace, Brightwater",cottage,77.2,2005,381,WIL-07G,dripping tap in the kitchen; getting worse each week. Parts were ordered and a return visit booked. The children's room is the worst affected.
+1208,"Flat 07H, Yarrow Walk, Brightwater",terrace,109.7,1917,308,YAR-07H,damp patch by the window in the kitchen; getting worse each week.
+1209,"Flat 07A, Aspen Mews, Brightwater",low-rise flat,62.0,1954,279,ASP-07A,loose ridge tiles on the landing; back again after last winter's fix. Parts were ordered and a return visit booked. We had to stay home two days for one repair.
+1210,"Flat 07B, Bramble Yard, Brightwater",maisonette,101.9,1991,285,BRA-07B,failed outdoor light in the loft; back again after last winter's fix.
+1211,"Flat 07C, Clover Court, Brightwater",bungalow,104.5,1903,204,CLO-07C,failed outdoor light by the back door; reported twice before.
+1212,"Flat 07D, Heather Row, Brightwater",converted house,91.1,1940,393,HEA-07D,loose stair tread above the front door; back again after last winter's fix. Two visits were needed because the first had no parts. We had to stay home two days for one repair.
+1213,"Flat 07E, Larch Close, Brightwater",mid-rise flat,42.6,1977,212,LAR-07E,condensation on a bedroom wall in the loft; back again after last winter's fix. The job was closed after one visit. We would rather it was fixed properly once.
+1214,"Flat 07F, Medlar House, Brightwater",cottage,48.4,2014,290,MED-07F,slow bath drain in the bathroom; getting worse each week. Two visits were needed because the first had no parts. The new part has made a real difference.
+1215,"Flat 07G, Spindle Terrace, Brightwater",terrace,42.7,1926,366,SPI-07G,torn roofing felt in the bathroom; reported at the annual visit.
+1216,"Flat 07H, Thorn Walk, Brightwater",low-rise flat,45.5,1963,384,THO-07H,sticking door in the living room; reported twice before.
+1217,"Flat 07A, Wych Mews, Brightwater",maisonette,45.0,2000,325,WYC-07A,"knocking pipes in the bathroom; reported twice before. The fault was traced to the same cause as the last job. It is fine now, thank you."
+1218,"Flat 08B, Alder Court, Brightwater",terrace,56.6,1890,183,ALD-08B,condensation on a bedroom wall in the back bedroom; noticed by the neighbour below.
+1219,"Flat 08C, Birch Row, Brightwater",low-rise flat,71.0,1927,298,BIR-08C,"rotten skirting in the back bedroom; noticed by the neighbour below. The tenant was out at the first visit, so it was rebooked. The children's room is the worst affected."
+1220,"Flat 08D, Cedar Close, Brightwater",maisonette,63.3,1964,302,CED-08D,scorched socket in the kitchen; noticed by the neighbour below.
+1221,"Flat 08E, Damson House, Brightwater",bungalow,60.9,2001,410,DAM-08E,black mould behind the wardrobe in the loft; back again after last winter's fix.
+1222,"Flat 08F, Elder Terrace, Brightwater",converted house,67.2,1913,352,ELD-08F,slipped slates in the bathroom; noticed by the neighbour below.
+1223,"Flat 08G, Fennel Walk, Brightwater",mid-rise flat,54.5,1950,233,FEN-08G,cistern running on the landing; reported at the annual visit.
+1224,"Flat 08H, Gorse Mews, Brightwater",cottage,87.7,1987,261,GOR-08H,damp patch by the window in the kitchen; reported twice before. A temporary fix was made; the cause is still there. We would rather it was fixed properly once.
+1225,"Flat 08A, Hazel Yard, Brightwater",terrace,91.6,1899,178,HAZ-08A,chirping smoke alarm in the bathroom; first noticed in October.
+1226,"Flat 08B, Ivy Court, Brightwater",low-rise flat,101.2,1936,177,IVY-08B,no hot water by the back door; getting worse each week. The repair was done and photographed for the file. We have asked about this three times now.
+1227,"Flat 08C, Juniper Row, Brightwater",maisonette,89.8,1973,320,JUN-08C,dripping tap in the kitchen; noticed by the neighbour below. The job was closed after one visit. We had to stay home two days for one repair.
+1228,"Flat 08D, Linden Close, Brightwater",bungalow,87.0,2010,281,LIN-08D,failed outdoor light in the bathroom; getting worse each week.
+1229,"Flat 08E, Maple House, Brightwater",converted house,43.1,1922,114,MAP-08E,window that will not lock in the stairwell; since the cold snap. The repair was done and photographed for the file. The children's room is the worst affected.
+1230,"Flat 08F, Nettle Terrace, Brightwater",mid-rise flat,54.3,1959,396,NET-08F,draught at the letterbox by the back door; back again after last winter's fix. The repair was done and photographed for the file. It keeps coming back every winter.
+1231,"Flat 08G, Osier Walk, Brightwater",cottage,49.0,1996,270,OSI-08G,seized stopcock in the living room; first noticed in October.
+1232,"Flat 08H, Poplar Mews, Brightwater",terrace,109.3,1908,364,POP-08H,torn roofing felt above the front door; reported at the annual visit.
+1233,"Flat 08A, Quince Yard, Brightwater",low-rise flat,95.0,1945,398,QUI-08A,scorched socket in the living room; noticed by the neighbour below. Parts were ordered and a return visit booked. We have asked about this three times now.
+1234,"Flat 08B, Rowan Court, Brightwater",maisonette,66.6,1982,205,ROW-08B,musty smell in the hall in the loft; back again after last winter's fix.
+1235,"Flat 08C, Sorrel Row, Brightwater",bungalow,80.2,1894,174,SOR-08C,blocked gutter in the back bedroom; noticed by the neighbour below. Two visits were needed because the first had no parts. We would rather it was fixed properly once.
+1236,"Flat 08D, Teasel Close, Brightwater",converted house,97.7,1931,277,TEA-08D,"window that will not lock in the kitchen; back again after last winter's fix. The tenant was out at the first visit, so it was rebooked. The children's room is the worst affected."
+1237,"Flat 08E, Vetch House, Brightwater",mid-rise flat,64.7,1968,286,VET-08E,musty smell in the hall in the kitchen; back again after last winter's fix.
+1238,"Flat 08F, Willow Terrace, Brightwater",cottage,108.6,2005,401,WIL-08F,fence panel down in the kitchen; first noticed in October. The repair was done and photographed for the file. We have asked about this three times now.
+1239,"Flat 08G, Yarrow Walk, Brightwater",terrace,63.6,1917,414,YAR-08G,damp patch by the window above the front door; back again after last winter's fix. Two visits were needed because the first had no parts. The new part has made a real difference.
+1240,"Flat 08H, Aspen Mews, Brightwater",low-rise flat,44.1,1954,115,ASP-08H,sticking door on the landing; reported at the annual visit. The repair was done and photographed for the file. The children's room is the worst affected.
+1241,"Flat 08A, Bramble Yard, Brightwater",maisonette,70.4,1991,276,BRA-08A,perished seal in the living room; reported at the annual visit. A temporary fix was made; the cause is still there. The visit was quick and the fitter was polite.
+1242,"Flat 08B, Clover Court, Brightwater",bungalow,96.0,1903,272,CLO-08B,"broken window catch in the stairwell; first noticed in October. The tenant was out at the first visit, so it was rebooked. The new part has made a real difference."
+1243,"Flat 08C, Heather Row, Brightwater",converted house,94.6,1940,405,HEA-08C,leak under the sink by the back door; back again after last winter's fix.
+1244,"Flat 08D, Larch Close, Brightwater",mid-rise flat,97.8,1977,110,LAR-08D,radiator cold at the top in the stairwell; worse after heavy rain. The contractor attended and made it safe. The new part has made a real difference.
+1245,"Flat 08E, Medlar House, Brightwater",cottage,49.5,2014,143,MED-08E,torn roofing felt in the living room; since the cold snap.
+1246,"Flat 08F, Spindle Terrace, Brightwater",terrace,51.9,1926,169,SPI-08F,damp patch by the window in the loft; since the cold snap.
+1247,"Flat 08G, Thorn Walk, Brightwater",low-rise flat,43.8,1963,166,THO-08G,consumer unit tripping in the stairwell; noticed by the neighbour below.
+1248,"Flat 08H, Wych Mews, Brightwater",maisonette,100.1,2000,242,WYC-08H,boiler lockout in the kitchen; reported at the annual visit.
+1249,"Flat 09A, Alder Court, Brightwater",terrace,106.4,1890,138,ALD-09A,dead extractor fan in the living room; since the cold snap. The repair was done and photographed for the file. We had to stay home two days for one repair.
+1250,"Flat 09B, Birch Row, Brightwater",low-rise flat,72.6,1927,268,BIR-09B,dripping tap in the back bedroom; since the cold snap. A temporary fix was made; the cause is still there. The new part has made a real difference.
+1251,"Flat 09C, Cedar Close, Brightwater",maisonette,93.8,1964,295,CED-09C,seized stopcock in the kitchen; back again after last winter's fix. The repair was done and photographed for the file. It keeps coming back every winter.
+1252,"Flat 09D, Damson House, Brightwater",bungalow,75.4,2001,384,DAM-09D,fence panel down in the back bedroom; worse after heavy rain.
+1253,"Flat 09E, Elder Terrace, Brightwater",converted house,51.5,1913,97,ELD-09E,"pressure dropping in the stairwell; noticed by the neighbour below. The tenant was out at the first visit, so it was rebooked. It keeps coming back every winter."
+1254,"Flat 09F, Fennel Walk, Brightwater",mid-rise flat,50.4,1950,144,FEN-09F,mould in the bathroom corner by the back door; worse after heavy rain.
+1255,"Flat 09G, Gorse Mews, Brightwater",cottage,107.5,1987,150,GOR-09G,"loose ridge tiles in the kitchen; since the cold snap. The tenant was out at the first visit, so it was rebooked. We had to stay home two days for one repair."
+1256,"Flat 09H, Hazel Yard, Brightwater",terrace,43.5,1899,143,HAZ-09H,dead extractor fan in the kitchen; getting worse each week.
+1257,"Flat 09A, Ivy Court, Brightwater",low-rise flat,104.7,1936,176,IVY-09A,cracked pane on the landing; noticed by the neighbour below.
+1258,"Flat 09B, Juniper Row, Brightwater",maisonette,38.4,1973,294,JUN-09B,"consumer unit tripping in the kitchen; noticed by the neighbour below. The fault was traced to the same cause as the last job. It is fine now, thank you."
+1259,"Flat 09C, Linden Close, Brightwater",bungalow,86.1,2010,360,LIN-09C,draught at the letterbox in the living room; worse after heavy rain.
+1260,"Flat 09D, Maple House, Brightwater",converted house,86.4,1922,153,MAP-09D,"condensation on a bedroom wall by the back door; since the cold snap. The tenant was out at the first visit, so it was rebooked. It is fine now, thank you."
+1261,"Flat 09E, Nettle Terrace, Brightwater",mid-rise flat,74.2,1959,296,NET-09E,slipped slates on the landing; noticed by the neighbour below.
+1262,"Flat 09F, Osier Walk, Brightwater",cottage,67.6,1996,154,OSI-09F,damp patch by the window on the landing; first noticed in October. Parts were ordered and a return visit booked. It took a month to hear anything.
+1263,"Flat 09G, Poplar Mews, Brightwater",terrace,54.5,1908,254,POP-09G,musty smell in the hall in the living room; since the cold snap.
+1264,"Flat 09H, Quince Yard, Brightwater",low-rise flat,51.2,1945,95,QUI-09H,draught at the letterbox in the back bedroom; first noticed in October. The repair was done and photographed for the file. The new part has made a real difference.
+1265,"Flat 09A, Rowan Court, Brightwater",maisonette,61.1,1982,191,ROW-09A,"pressure dropping on the landing; back again after last winter's fix. The tenant was out at the first visit, so it was rebooked. The children's room is the worst affected."
+1266,"Flat 09B, Sorrel Row, Brightwater",bungalow,67.5,1894,420,SOR-09B,draught at the letterbox in the living room; first noticed in October.
+1267,"Flat 09C, Teasel Close, Brightwater",converted house,57.9,1931,406,TEA-09C,thermostat not responding at the rear of the building; first noticed in October. Parts were ordered and a return visit booked. The new part has made a real difference.
+1268,"Flat 09D, Vetch House, Brightwater",mid-rise flat,88.1,1968,171,VET-09D,fence panel down in the bathroom; reported twice before.
+1269,"Flat 09E, Willow Terrace, Brightwater",cottage,109.3,2005,156,WIL-09E,slipped slates in the back bedroom; since the cold snap. Parts were ordered and a return visit booked. We have asked about this three times now.
+1270,"Flat 09F, Yarrow Walk, Brightwater",terrace,110.2,1917,274,YAR-09F,condensation on a bedroom wall in the loft; reported twice before. The contractor attended and made it safe. It keeps coming back every winter.
+1271,"Flat 09G, Aspen Mews, Brightwater",low-rise flat,109.8,1954,194,ASP-09G,loose stair tread in the bathroom; since the cold snap.
+1272,"Flat 09H, Bramble Yard, Brightwater",maisonette,75.3,1991,157,BRA-09H,broken trickle vent in the kitchen; first noticed in October.
+1273,"Flat 09A, Clover Court, Brightwater",bungalow,93.3,1903,250,CLO-09A,lifted flashing in the loft; since the cold snap. A temporary fix was made; the cause is still there. It keeps coming back every winter.
+1274,"Flat 09B, Heather Row, Brightwater",converted house,74.2,1940,274,HEA-09B,slow bath drain in the stairwell; since the cold snap.
+1275,"Flat 09C, Larch Close, Brightwater",mid-rise flat,102.8,1977,191,LAR-09C,damp patch by the window in the loft; worse after heavy rain. A temporary fix was made; the cause is still there. Nobody told us when they were coming.
+1276,"Flat 09D, Medlar House, Brightwater",cottage,43.5,2014,334,MED-09D,loose ridge tiles in the stairwell; reported twice before.
+1277,"Flat 09E, Spindle Terrace, Brightwater",terrace,46.4,1926,106,SPI-09E,sticking door in the living room; reported twice before. The contractor attended and made it safe. We have asked about this three times now.
+1278,"Flat 09F, Thorn Walk, Brightwater",low-rise flat,67.5,1963,230,THO-09F,noisy pump in the stairwell; since the cold snap.
+1279,"Flat 09G, Wych Mews, Brightwater",maisonette,69.4,2000,390,WYC-09G,slow bath drain at the rear of the building; noticed by the neighbour below.
+1280,"Flat 10H, Alder Court, Brightwater",terrace,49.6,1890,133,ALD-10H,scorched socket at the rear of the building; reported twice before.
+1281,"Flat 10A, Birch Row, Brightwater",low-rise flat,89.0,1927,338,BIR-10A,slipped slates in the living room; back again after last winter's fix.
+1282,"Flat 10B, Cedar Close, Brightwater",maisonette,58.3,1964,361,CED-10B,slipped slates in the back bedroom; back again after last winter's fix.
+1283,"Flat 10C, Damson House, Brightwater",bungalow,93.1,2001,203,DAM-10C,boiler lockout in the kitchen; reported at the annual visit.
+1284,"Flat 10D, Elder Terrace, Brightwater",converted house,111.8,1913,322,ELD-10D,slipped slates in the stairwell; reported at the annual visit. The repair was done and photographed for the file. The children's room is the worst affected.
