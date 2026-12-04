@@ -1,0 +1,18 @@
+version: 1
+project:
+  title: Planned repairs
+  description: Invented for Augmentable Console's tests.
+  toc:
+    - file: index.md
+    - file: deck-outline.md
+    - file: roofs.md
+    - file: boilers.md
+    - file: damp.md
+    - file: tenants.md
+    - file: contractors.md
+    - file: costs.md
+    - file: funding.md
+    - file: risks.md
+    - file: method.md
+site:
+  template: book-theme
